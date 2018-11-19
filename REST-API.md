@@ -17,6 +17,70 @@
             "token": "asj5g7126"
         }
 ---
+**Create a Company Account**
+---
+* **URL** `localhost:8080/api/company`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+        
+        {
+            "name": "Siemens",
+            "username": "siemens",
+            "password": "mypassword"
+        }
+* **Responce:**
+        
+        {
+            "id": "123123",
+            "name": "Siemens",
+            "username": "siemens"
+        }
+---
+**Update a Company Account**
+---
+* **URL** `localhost:8080/api/company/{companyId}`
+* **Method:** `PUT`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+        
+        {
+            "id": "123123",
+            "name": "Siemens",
+            "username": "siemens",
+            "password": "mypassword"
+        }
+* **Responce:**
+        
+        {
+            "id": "123123",
+            "name": "Siemens",
+            "username": "siemens"
+        }
+---
+**Retrieve a Company Info**
+---
+* **URL** `localhost:8080/api/company/{companyId}`
+* **Method:** `GET`
+* **Headers:** `Content-Type: application/json`
+* **Responce:**
+        
+        {
+            "name": "Siemens"
+        }
+---
+**Retrieve Companies Info**
+---
+* **URL** `localhost:8080/api/company/`
+* **Method:** `GET`
+* **Headers:** `Content-Type: application/json`
+* **Responce:**
+        
+        {
+            "name": "Siemens"
+        },
+        ...
+---
 **Create a Representative Account**
 ---
 * **URL** `localhost:8080/api/company/{companyId}/representative`
