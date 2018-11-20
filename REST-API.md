@@ -25,61 +25,53 @@
 * **Body:**
         
         {
-            "name": "Siemens",
-            "username": "siemens",
+            "name": "apple",
+            "description": "electronic devices company"
+            "username": "apple123",
             "password": "mypassword"
         }
-* **Responce:**
+* **Response:**
         
         {
-            "id": "123123",
-            "name": "Siemens",
-            "username": "siemens"
-        }
----
-**Update a Company Account**
----
-* **URL** `localhost:8080/api/company/{companyId}`
-* **Method:** `PUT`
-* **Headers:** `Content-Type: application/json`
-* **Body:**
-        
-        {
-            "id": "123123",
-            "name": "Siemens",
-            "username": "siemens",
+            "id": "1738"
+            "name": "apple",
+            "description": "electronic devices company"
+            "username": "apple123",
             "password": "mypassword"
         }
-* **Responce:**
-        
-        {
-            "id": "123123",
-            "name": "Siemens",
-            "username": "siemens"
-        }
 ---
-**Retrieve a Company Info**
+**Retrieve a Company**
 ---
 * **URL** `localhost:8080/api/company/{companyId}`
 * **Method:** `GET`
 * **Headers:** `Content-Type: application/json`
-* **Responce:**
+* **Response:**
         
         {
-            "name": "Siemens"
+            "id": "1738"
+            "name": "apple",
+            "description": "electronic devices company"
+            "username": "apple123",
+            "password": "mypassword"
         }
 ---
-**Retrieve Companies Info**
+**Retrieve Companies**
 ---
 * **URL** `localhost:8080/api/company/`
 * **Method:** `GET`
 * **Headers:** `Content-Type: application/json`
-* **Responce:**
-        
-        {
-            "name": "Siemens"
-        },
-        ...
+* **Response:**
+
+        [
+            {
+                "id": "23842834"
+                "name": "apple",
+                "description": "electronic devices company"
+                "username": "apple123",
+                "password": "mypassword"
+            },
+            ...
+        ]
 ---
 **Create a Representative Account**
 ---
