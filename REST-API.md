@@ -77,7 +77,7 @@
 
 **Create a Representative**
 ---
-* **URL** `localhost:8080/api/representative/{companyId}`
+* **URL** `localhost:8080/api/representative`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: asj5g7126`
 * **Body:**
@@ -98,7 +98,7 @@
 ---
 **Retrieve Representatives**
 ---
-* **URL** `localhost:8080/api/representative/{companyId}`
+* **URL** `localhost:8080/api/representative`
 * **Method:** `GET`
 * **Headers:** `Authorization: asj5g7126`
 * **Response:**
