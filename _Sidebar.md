@@ -1,12 +1,11 @@
-### System Admin's APIs
+### Company's APIs
 * [Create Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-company)
 * [Retrieve a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-company)
 * [Retrieve Companies](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-companies)
-
-### Company's APIs
 * [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login)
-* [Create a Representative Account](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-representative)
-* [Retrieve a Representative](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-representative)
+
+### Representative's APIs
+* [Create a Representative](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-representative)
 * [Retrieve Representatives](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-representatives)
 
 ### Consumer's API
