@@ -1,23 +1,6 @@
-## Company's APIs
+## System Admin's APIs
 
-**Login**
----
-* **URL** `localhost:8080/api/company/login`
-* **Method:** `PUT`
-* **Headers:** `Content-Type: application/json`
-* **Body:**
-        
-        {
-            "username": "john3192",
-            "password": "mymanuals"
-        }
-* **Response:**
-
-        {
-            "token": "asj5g7126"
-        }
----
-**Create a Company Account**
+**Create a Company**
 ---
 * **URL** `localhost:8080/api/company`
 * **Method:** `POST`
@@ -73,7 +56,25 @@
             ...
         ]
 ---
-**Create a Representative Account**
+## Company's APIs
+**Login**
+---
+* **URL** `localhost:8080/api/company/login`
+* **Method:** `PUT`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+        
+        {
+            "username": "john3192",
+            "password": "mymanuals"
+        }
+* **Response:**
+
+        {
+            "token": "asj5g7126"
+        }
+---
+**Create a Representative**
 ---
 * **URL** `localhost:8080/api/company/{companyId}/representative`
 * **Method:** `POST`
