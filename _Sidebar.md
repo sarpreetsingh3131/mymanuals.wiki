@@ -1,5 +1,5 @@
 ### System Admin's APIs
-* [Create Company Account](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-company)
+* [Create Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-company)
 * [Retrieve a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-company)
 * [Retrieve Companies](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-companies)
 
