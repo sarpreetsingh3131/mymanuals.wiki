@@ -1,4 +1,4 @@
-## System Admin's APIs
+## Company's APIs
 
 **Create a Company**
 ---
@@ -56,7 +56,6 @@
             ...
         ]
 ---
-## Company's APIs
 **Login**
 ---
 * **URL** `localhost:8080/api/company/login`
@@ -74,9 +73,11 @@
             "token": "asj5g7126"
         }
 ---
+## Representative's API
+
 **Create a Representative**
 ---
-* **URL** `localhost:8080/api/company/{companyId}/representative`
+* **URL** `localhost:8080/api/representative/{companyId}`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: asj5g7126`
 * **Body:**
@@ -95,23 +96,9 @@
             "password": "mypassoword"
         }
 ---
-**Retrieve a Representative**
----
-* **URL** `localhost:8080/api/company/{companyId}/representative/{representativeId}`
-* **Method:** `GET`
-* **Headers:** `Authorization: asj5g7126`
-* **Response:**
-
-        {
-            "id": "23842834"
-            "name": "john",
-            "username": "john31",
-            "password": "mypassoword"
-        }
----
 **Retrieve Representatives**
 ---
-* **URL** `localhost:8080/api/company/{companyId}/representative`
+* **URL** `localhost:8080/api/representative/{companyId}`
 * **Method:** `GET`
 * **Headers:** `Authorization: asj5g7126`
 * **Response:**
