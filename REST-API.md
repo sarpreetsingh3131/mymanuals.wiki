@@ -139,7 +139,7 @@
 **Login**
 ---
 * **URL** `localhost:8080/api/consumer/login`
-* **Method:** `POST`
+* **Method:** `PUT`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
         
