@@ -2,7 +2,7 @@
 
 **Create a Company**
 ---
-* **URL** `localhost:8080/api/company`
+* **URL** `http://localhost:8080/api/company`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
@@ -25,7 +25,7 @@
 ---
 **Retrieve a Company**
 ---
-* **URL** `localhost:8080/api/company/{companyId}`
+* **URL** `http://localhost:8080/api/company/{companyId}`
 * **Method:** `GET`
 * **Headers:** `Content-Type: application/json`
 * **Response:**
@@ -40,7 +40,7 @@
 ---
 **Retrieve Companies**
 ---
-* **URL** `localhost:8080/api/company/`
+* **URL** `http://localhost:8080/api/company/`
 * **Method:** `GET`
 * **Headers:** `Content-Type: application/json`
 * **Response:**
@@ -58,7 +58,7 @@
 ---
 **Login**
 ---
-* **URL** `localhost:8080/api/company/login`
+* **URL** `http://localhost:8080/api/company/login`
 * **Method:** `PUT`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
@@ -77,7 +77,7 @@
 
 **Create a Representative**
 ---
-* **URL** `localhost:8080/api/representative`
+* **URL** `http://localhost:8080/api/representative`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: asj5g7126`
 * **Body:**
@@ -98,7 +98,7 @@
 ---
 **Retrieve Representatives**
 ---
-* **URL** `localhost:8080/api/representative`
+* **URL** `http://localhost:8080/api/representative`
 * **Method:** `GET`
 * **Headers:** `Authorization: asj5g7126`
 * **Response:**
@@ -117,7 +117,7 @@
 
 **Sign Up**
 ---
-* **URL** `localhost:8080/api/consumer/signup`
+* **URL** `http://localhost:8080/api/consumer/signup`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
@@ -138,7 +138,7 @@
 ---
 **Login**
 ---
-* **URL** `localhost:8080/api/consumer/login`
+* **URL** `http://localhost:8080/api/consumer/login`
 * **Method:** `PUT`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
