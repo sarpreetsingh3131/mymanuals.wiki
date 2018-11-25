@@ -11,3 +11,6 @@
 ### Consumer's API
 * [Sign Up](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#sign-up)
 * [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-1)
+
+### Product's API
+* [](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#sign-up)
