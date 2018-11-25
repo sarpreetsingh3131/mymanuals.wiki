@@ -156,6 +156,7 @@
 ## Product's APIs
 
 **Create a Product**
+---
 * **URL** `http://localhost:8080/api/product`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
