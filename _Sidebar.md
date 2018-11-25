@@ -13,4 +13,4 @@
 * [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-1)
 
 ### Product's API
-* [](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#sign-up)
+* [Create a Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-product)
