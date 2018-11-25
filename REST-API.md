@@ -9,16 +9,16 @@
         
         {
             "name": "apple",
-            "description": "electronic devices company"
+            "description": "electronic devices company",
             "username": "apple123",
             "password": "mypassword"
         }
 * **Response:**
         
         {
-            "id": "1738"
+            "id": "1738",
             "name": "apple",
-            "description": "electronic devices company"
+            "description": "electronic devices company",
             "username": "apple123",
             "password": "mypassword"
         }
@@ -31,9 +31,9 @@
 * **Response:**
         
         {
-            "id": "1738"
+            "id": "1738",
             "name": "apple",
-            "description": "electronic devices company"
+            "description": "electronic devices company",
             "username": "apple123",
             "password": "mypassword"
         }
@@ -47,9 +47,9 @@
 
         [
             {
-                "id": "23842834"
+                "id": "23842834",
                 "name": "apple",
-                "description": "electronic devices company"
+                "description": "electronic devices company",
                 "username": "apple123",
                 "password": "mypassword"
             },
@@ -79,7 +79,7 @@
 ---
 * **URL** `http://localhost:8080/api/representative`
 * **Method:** `POST`
-* **Headers:** `Content-Type: application/json, Authorization: asj5g7126`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
         
         {
@@ -90,7 +90,7 @@
 * **Response:**
         
         {
-            "id": "23842834"
+            "id": "23842834",
             "name": "john",
             "username": "john31",
             "password": "mypassoword"
@@ -100,12 +100,12 @@
 ---
 * **URL** `http://localhost:8080/api/representative`
 * **Method:** `GET`
-* **Headers:** `Authorization: asj5g7126`
+* **Headers:** `Authorization: <token>`
 * **Response:**
 
         [
             {
-                "id": "23842834"
+                "id": "23842834",
                 "name": "john",
                 "username": "john31",
                 "password": "mypassoword"
@@ -123,14 +123,14 @@
 * **Body:**
         
         {
-            "name": "john"
+            "name": "john",
             "username": "john3192",
             "password": "mymanuals"
         }
 * **Response:**
         
         {
-            "id": "23842834"
+            "id": "23842834",
             "name": "john",
             "username": "john31",
             "password": "mypassoword"
@@ -151,4 +151,64 @@
         
         {
             "token": "asj5g7126"
+        }
+---
+## Product's APIs
+* **URL** `http://localhost:8080/api/product`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+        
+        {
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "images": [
+                {
+                    "name": "image name",
+                    "type": "jpeg",
+                    "data": "image data"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "name": "manual name",
+                    "type": "pdf",
+                    "data": "pdf data"
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "Smart TV"
+            }
+        }
+* **Response:**
+        
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "images": [
+                {
+                    "id": 2,
+                    "name": "image name",
+                    "type": "jpeg",
+                    "data": "image data"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 3,
+                    "name": "manual name",
+                    "type": "pdf",
+                    "data": "pdf data"
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "Smart TV"
+            }
         }
