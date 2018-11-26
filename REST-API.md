@@ -215,3 +215,49 @@
                 "name": "Smart TV"
             }
         }
+---
+## Category's APIs
+
+**Create a Category**
+---
+* **URL** `http://localhost:8080/api/category`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+        
+        {
+            "name": "phones"
+        }
+* **Response:**
+        
+        {
+            "id": "1",
+            "name": "phones"
+        }
+---
+**Retrieve a Category**
+---
+* **URL** `http://localhost:8080/api/category/{categoryId}`
+* **Method:** `GET`
+* **Headers:** `Content-Type: application/json`
+* **Response:**
+        
+        {
+            "id": "1",
+            "name": "phones"
+        }
+---
+**Retrieve Categories**
+---
+* **URL** `http://localhost:8080/api/category`
+* **Method:** `GET`
+* **Headers:** `Content-Type: application/json`
+* **Response:**
+
+        [
+            {
+                "id": "1",
+                "name": "phones"
+            },
+            ...
+        ]
