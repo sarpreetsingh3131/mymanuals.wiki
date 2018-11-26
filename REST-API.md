@@ -27,7 +27,6 @@
 ---
 * **URL** `http://localhost:8080/api/company/{companyId}`
 * **Method:** `GET`
-* **Headers:** `Content-Type: application/json`
 * **Response:**
         
         {
@@ -42,7 +41,6 @@
 ---
 * **URL** `http://localhost:8080/api/company/`
 * **Method:** `GET`
-* **Headers:** `Content-Type: application/json`
 * **Response:**
 
         [
@@ -239,7 +237,6 @@
 ---
 * **URL** `http://localhost:8080/api/category/{categoryId}`
 * **Method:** `GET`
-* **Headers:** `Content-Type: application/json`
 * **Response:**
         
         {
@@ -251,7 +248,6 @@
 ---
 * **URL** `http://localhost:8080/api/category`
 * **Method:** `GET`
-* **Headers:** `Content-Type: application/json`
 * **Response:**
 
         [
