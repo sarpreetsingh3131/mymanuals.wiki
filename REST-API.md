@@ -214,6 +214,33 @@
             }
         }
 ---
+**Retrieve Products by category**
+* **URL** `http://localhost:8080/api/product/{categoryId}`
+* **Method:** `GET`
+* **Response:**
+        
+        {
+        "id": 1,
+        "name": "testName",
+        "model": "testModel",
+        "images": [
+            {
+                "id": 1,
+                "name": "testImage",
+                "type": "jpg",
+                "data": "1234"
+            }
+        ],
+        "manuals": [],
+        "category": {
+            "id": 1,
+            "name": "testCategory"
+        }
+    },
+   
+---
+
+
 ## Category's APIs
 
 **Create a Category**
