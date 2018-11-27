@@ -14,6 +14,7 @@
 
 ### Product's API
 * [Create a Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-product)
+* [Retrieve Products By Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-products-by-category)
 
 ### Category's APIs
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
