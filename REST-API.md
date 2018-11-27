@@ -219,35 +219,37 @@
 * **URL** `http://localhost:8080/api/product?category=<categoryId>`
 * **Method:** `GET`
 * **Response:**
-[
-    {
-        "id": 1,
-        "name": "Samsung 4K Smart TV",
-        "model": "UE55F8000AFXZ",
-        "images": [
+
+        [
             {
                 "id": 1,
-                "name": "image name",
-                "type": "jpg",
-                "data": "image data"
+                "name": "Samsung 4K Smart TV",
+                "model": "UE55F8000AFXZ",
+                "images": [
+                    {
+                        "id": 1,
+                        "name": "image name",
+                        "type": "jpg",
+                        "data": "image data"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "name": "manual name",
+                        "type": "pdf",
+                        "data": "pdf data"  
+                    },
+                    ...
+                ],
+                "category": {
+                    "id": 1,
+                    "name": "tv"
+                }
             },
             ...
-        ],
-        "manuals": [
-            {
-                "id": 1,
-                "name": "manual name",
-                "type": "pdf",
-                "data": "pdf data"  
-            }
-        ],
-        "category": {
-            "id": 1,
-            "name": "tv"
-        }
-    },
-    ...
-]
+        ]
 ---
 ## Category's APIs
 
