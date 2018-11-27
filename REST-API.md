@@ -214,34 +214,41 @@
             }
         }
 ---
-**Retrieve Products by category**
+**Retrieve Products By Category**
 ---
-* **URL** `http://localhost:8080/api/product/{categoryId}`
+* **URL** `http://localhost:8080/api/product?category=<categoryId>`
 * **Method:** `GET`
 * **Response:**
-        
-        {
+[
+    {
         "id": 1,
-        "name": "testName",
-        "model": "testModel",
+        "name": "Samsung 4K Smart TV",
+        "model": "UE55F8000AFXZ",
         "images": [
             {
                 "id": 1,
-                "name": "testImage",
+                "name": "image name",
                 "type": "jpg",
-                "data": "1234"
+                "data": "image data"
+            },
+            ...
+        ],
+        "manuals": [
+            {
+                "id": 1,
+                "name": "manual name",
+                "type": "pdf",
+                "data": "pdf data"  
             }
         ],
-        "manuals": [],
         "category": {
             "id": 1,
-            "name": "testCategory"
+            "name": "tv"
         }
-    
-   
+    },
+    ...
+]
 ---
-
-
 ## Category's APIs
 
 **Create a Category**
