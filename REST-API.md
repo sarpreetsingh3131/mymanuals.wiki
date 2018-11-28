@@ -216,7 +216,7 @@
 ---
 **Retrieve Products By Category**
 ---
-* **URL** `http://localhost:8080/api/product?category=<categoryId>`
+* **URL** `http://localhost:8080/api/product?categoryId=<categoryId>`
 * **Method:** `GET`
 * **Response:**
 
