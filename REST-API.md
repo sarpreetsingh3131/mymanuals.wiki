@@ -111,6 +111,23 @@
             ...
         ]
 ---
+**Login**
+---
+* **URL** `http://localhost:8080/api/representative/login`
+* **Method:** `PUT`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+        
+        {
+            "username": "john3192",
+            "password": "mymanuals"
+        }
+* **Response:**
+        
+        {
+            "token": "asj5g7126"
+        }
+---
 ## Consumer's APIs
 
 **Sign Up**
