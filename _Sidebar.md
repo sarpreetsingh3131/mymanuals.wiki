@@ -7,10 +7,11 @@
 ### Representative's APIs
 * [Create a Representative](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-representative)
 * [Retrieve Representatives](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-representatives)
+* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-1)
 
 ### Consumer's API
 * [Sign Up](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#sign-up)
-* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-1)
+* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-2)
 
 ### Product's API
 * [Create a Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-product)
