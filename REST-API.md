@@ -256,6 +256,7 @@
             ...
         ]
 ---
+
 **Retrieve Product By Id**
 ---
 * **URL** `http://localhost:8080/api/product/{id}`
