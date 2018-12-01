@@ -221,7 +221,7 @@
                 "name": "tv"
             }
         }
-
+---
 **Retrieve Products By Category**
 ---
 * **URL** `http://localhost:8080/api/product/category/{categoryId}`
@@ -256,39 +256,36 @@
             ...
         ]
 ---
-**Retrieve Product By Product ID**
+**Retrieve Product By Id**
 ---
-* **URL** `http://localhost:8080/api/product/{ProductId}`
+* **URL** `http://localhost:8080/api/product/{id}`
 * **Method:** `GET`
 * **Response:**
 
-        [
-            {
-                "id": 1,
-                "name": "Samsung 4K Smart TV",
-                "model": "UE55F8000AFXZ",
-                "images": [
-                    {
-                        "id": 1,
-                        "url": "http://localhost:8080/images/162t173sjcn233.png"
-                    },
-                    ...
-                ],
-                "manuals": [
-                    {
-                        "id": 1,
-                        "description": "manual description",
-                        "url": "http://localhost:8080/images/162tqdie.pdf"
-                    },
-                    ...
-                ],
-                "category": {
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "images": [
+                {
                     "id": 1,
-                    "name": "tv"
-                }
-            },
-            ...
-        ]
+                    "url": "http://localhost:8080/images/162t173sjcn233.png"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description",
+                    "url": "http://localhost:8080/images/162tqdie.pdf"
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            }
+        }
 ---
 
 **Search Products**
