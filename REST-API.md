@@ -193,7 +193,6 @@
                 "name": "tv"
             }
         }
----
 
 *NOTE:* After this, you have to send a new request to save the products's images and/or manuals.
 
