@@ -16,7 +16,7 @@
 * **Response:**
         
         {
-            "id": "1738",
+            "id": 1738,
             "name": "apple",
             "description": "electronic devices company",
             "username": "apple123",
@@ -30,7 +30,7 @@
 * **Response:**
         
         {
-            "id": "1738",
+            "id": 1738,
             "name": "apple",
             "description": "electronic devices company",
             "username": "apple123",
@@ -45,7 +45,7 @@
 
         [
             {
-                "id": "23842834",
+                "id": 23842834,
                 "name": "apple",
                 "description": "electronic devices company",
                 "username": "apple123",
@@ -88,7 +88,7 @@
 * **Response:**
         
         {
-            "id": "23842834",
+            "id": 23842834,
             "name": "john",
             "username": "john31",
             "password": "mypassoword"
@@ -103,7 +103,7 @@
 
         [
             {
-                "id": "23842834",
+                "id": 23842834,
                 "name": "john",
                 "username": "john31",
                 "password": "mypassoword"
@@ -145,7 +145,7 @@
 * **Response:**
         
         {
-            "id": "23842834",
+            "id": 23842834,
             "name": "john",
             "username": "john31",
             "password": "mypassoword"
@@ -180,20 +180,7 @@
         {
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images": [
-                {
-                    "data": "base64 data"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "description": "manual description",
-                    "data": "base64 data"
-                },
-                ...
-            ],
-            "categoryId": "2"
+            "categoryId": 1
         }
 * **Response:**
 
@@ -201,26 +188,15 @@
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images": [
-                {
-                    "id": 1,
-                    "url": "http://localhost:8080/images/162t173sjcn233.png"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "id": 1,
-                    "description": "manual description",
-                    "url": "http://localhost:8080/images/162tqdie.pdf"
-                },
-                ...
-            ],
             "category": {
-                "id": 2,
+                "id": 1,
                 "name": "tv"
             }
         }
+---
+
+*NOTE:* After this, you have to send a new request to save the products's images and/or manuals.
+
 ---
 **Retrieve Products By Category**
 ---
@@ -233,21 +209,6 @@
                 "id": 1,
                 "name": "Samsung 4K Smart TV",
                 "model": "UE55F8000AFXZ",
-                "images": [
-                    {
-                        "id": 1,
-                        "url": "http://localhost:8080/images/162t173sjcn233.png"
-                    },
-                    ...
-                ],
-                "manuals": [
-                    {
-                        "id": 1,
-                        "description": "manual description",
-                        "url": "http://localhost:8080/images/162tqdie.pdf"
-                    },
-                    ...
-                ],
                 "category": {
                     "id": 1,
                     "name": "tv"
@@ -267,21 +228,6 @@
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images": [
-                {
-                    "id": 1,
-                    "url": "http://localhost:8080/images/162t173sjcn233.png"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "id": 1,
-                    "description": "manual description",
-                    "url": "http://localhost:8080/images/162tqdie.pdf"
-                },
-                ...
-            ],
             "category": {
                 "id": 1,
                 "name": "tv"
@@ -300,25 +246,80 @@
                 "id": 1,
                 "name": "Samsung 4K Smart TV",
                 "model": "UE55F8000AFXZ",
-                "images": [
-                    {
-                        "id": 1,
-                        "url": "http://localhost:8080/images/162t173sjcn233.png"
-                    },
-                    ...
-                ],
-                "manuals": [
-                    {
-                        "id": 1,
-                        "description": "manual description",
-                        "url": "http://localhost:8080/images/162tqdie.pdf"
-                    },
-                    ...
-                ],
                 "category": {
                     "id": 1,
                     "name": "tv"
                 }
+            },
+            ...
+        ]
+---
+## Image's APIs
+
+**Create an Image**
+---
+* **URL** `http://localhost:8080/api/image`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+        
+        {
+            "data": "base64 data",
+            "productId": 1
+        }
+* **Response:**
+        
+        {
+            "id": 1,
+            "url": "some url"
+        }
+---
+**Retrieve Images By Product Id**
+---
+* **URL** `http://localhost:8080/api/image/product{productId}`
+* **Method:** `GET`
+* **Response:**
+        
+        [
+            {
+                "id": 1,
+                "url": "some url"
+            },
+            ...
+        ]
+---
+## Manuals's APIs
+
+**Create a Manual**
+---
+* **URL** `http://localhost:8080/api/manual`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+        
+        {
+            "data": "base64 data",
+            "description": "manual description",
+            "productId": 1
+        }
+* **Response:**
+        
+        {
+            "id": 1,
+            "url": "some url"
+        }
+---
+**Retrieve Manuals By Product Id**
+---
+* **URL** `http://localhost:8080/api/manual/product{productId}`
+* **Method:** `GET`
+* **Response:**
+        
+        [
+            {
+                "id": 1,
+                "description": "some description",
+                "url": "some url"
             },
             ...
         ]
@@ -338,7 +339,7 @@
 * **Response:**
         
         {
-            "id": "1",
+            "id": 1,
             "name": "phones"
         }
 ---
@@ -349,7 +350,7 @@
 * **Response:**
         
         {
-            "id": "1",
+            "id": 1,
             "name": "phones"
         }
 ---
@@ -361,7 +362,7 @@
 
         [
             {
-                "id": "1",
+                "id": 1,
                 "name": "phones"
             },
             ...
