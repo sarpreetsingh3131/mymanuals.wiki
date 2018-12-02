@@ -180,6 +180,19 @@
         {
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
+            "images: [
+                {
+                    "data": "base64 data"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "description": "manual description",
+                    "data": "base64 data"
+                },
+                ...
+            ]
             "categoryId": 1
         }
 * **Response:**
@@ -188,14 +201,26 @@
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
+            "images": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ]
             "category": {
                 "id": 1,
                 "name": "tv"
             }
         }
-
-*NOTE:* After this, you have to send a new request to save the products's images and/or manuals.
-
 ---
 **Retrieve Products By Category**
 ---
@@ -208,6 +233,21 @@
                 "id": 1,
                 "name": "Samsung 4K Smart TV",
                 "model": "UE55F8000AFXZ",
+                "images": [
+                    {
+                        "id": 1,
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "description": "manual description"m
+                        "url": "some url"
+                    },
+                    ...
+                ]
                 "category": {
                     "id": 1,
                     "name": "tv"
@@ -227,6 +267,21 @@
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
+            "images": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ]
             "category": {
                 "id": 1,
                 "name": "tv"
@@ -245,80 +300,25 @@
                 "id": 1,
                 "name": "Samsung 4K Smart TV",
                 "model": "UE55F8000AFXZ",
+                "images": [
+                    {
+                        "id": 1,
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "description": "manual description"m
+                        "url": "some url"
+                    },
+                    ...
+                ]
                 "category": {
                     "id": 1,
                     "name": "tv"
                 }
-            },
-            ...
-        ]
----
-## Image's APIs
-
-**Create an Image**
----
-* **URL** `http://localhost:8080/api/image`
-* **Method:** `POST`
-* **Headers:** `Content-Type: application/json, Authorization: <token>`
-* **Body:**
-        
-        {
-            "data": "base64 data",
-            "productId": 1
-        }
-* **Response:**
-        
-        {
-            "id": 1,
-            "url": "some url"
-        }
----
-**Retrieve Images By Product Id**
----
-* **URL** `http://localhost:8080/api/image/product/{productId}`
-* **Method:** `GET`
-* **Response:**
-        
-        [
-            {
-                "id": 1,
-                "url": "some url"
-            },
-            ...
-        ]
----
-## Manuals's APIs
-
-**Create a Manual**
----
-* **URL** `http://localhost:8080/api/manual`
-* **Method:** `POST`
-* **Headers:** `Content-Type: application/json, Authorization: <token>`
-* **Body:**
-        
-        {
-            "data": "base64 data",
-            "description": "manual description",
-            "productId": 1
-        }
-* **Response:**
-        
-        {
-            "id": 1,
-            "url": "some url"
-        }
----
-**Retrieve Manuals By Product Id**
----
-* **URL** `http://localhost:8080/api/manual/product/{productId}`
-* **Method:** `GET`
-* **Response:**
-        
-        [
-            {
-                "id": 1,
-                "description": "some description",
-                "url": "some url"
             },
             ...
         ]
