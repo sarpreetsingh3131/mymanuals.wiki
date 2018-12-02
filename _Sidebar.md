@@ -19,6 +19,14 @@
 * [Search Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#search-products)
 * [Retrieve Product By Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id)
 
+### Image's API
+* [Create an Image](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-an-image)
+* [Retrieve Images By Product Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-images-by-product-id)
+
+### Manual's API
+* [Create a Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-manual)
+* [Retrieve Manuals By Product Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-manuals-by-product-id)
+
 ### Category's APIs
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
 * [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-category)
