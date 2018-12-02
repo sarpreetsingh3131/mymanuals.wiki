@@ -275,7 +275,7 @@
 ---
 **Retrieve Images By Product Id**
 ---
-* **URL** `http://localhost:8080/api/image/product{productId}`
+* **URL** `http://localhost:8080/api/image/product/{productId}`
 * **Method:** `GET`
 * **Response:**
         
@@ -310,7 +310,7 @@
 ---
 **Retrieve Manuals By Product Id**
 ---
-* **URL** `http://localhost:8080/api/manual/product{productId}`
+* **URL** `http://localhost:8080/api/manual/product/{productId}`
 * **Method:** `GET`
 * **Response:**
         
