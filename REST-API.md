@@ -172,24 +172,32 @@
 ---
 * **URL** `http://localhost:8080/api/consumer/badge`
 * **Method:** `POST`
-* **Headers:** `Content-Type: application/json, `Authorization: <token>`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
+        
         {
-	    "badge": true,
-	    "productId": 1
+            "badge": true,
+            "productId": 1
         }
 * **Response:**
        
         {
-            "id": 1,
-            "name": "product1",
-            "model": "123",
-            "category": {
-                "id": 1,
-                "name": "category"
-            },
-            "images": [],
-            "manuals": []
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "images: [
+                {
+                    "data": "base64 data"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "description": "manual description",
+                    "data": "base64 data"
+                },
+                ...
+            ]
+            "categoryId": 1
         }
 ---
 ## Product's APIs
@@ -347,22 +355,21 @@
             ...
         ]
 ---
-**Latest 10 Products**
+**Retrieve 10 Latest Products**
 ---
 * **URL** `http://localhost:8080/api/product/latest`
 * **Method:** `GET`
 * **Response:**
 
-
-      [
-        {
-          "id": 32,
-          "name": "Philips 32PFS4132",
-          "model": "32PFS4132",
-          "category": {
-            "id": 6,
-            "name": "Tvs"
-          },
+        [
+            {
+                "id": 32,
+                "name": "Philips 32PFS4132",
+                "model": "32PFS4132",
+                "category": {
+                    "id": 6,
+                    "name": "Tvs"
+                },
                 "images": [
                     {
                         "id": 1,
@@ -378,8 +385,8 @@
                     },
                     ...
                 ]
-        },
-        ...
+            },
+            ...
         ]
 
 ---
