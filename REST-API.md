@@ -347,6 +347,42 @@
             ...
         ]
 ---
+**Latest 10 Products**
+---
+* **URL** `http://localhost:8080/api/product/latest`
+* **Method:** `GET`
+* **Response:**
+
+
+      [
+        {
+          "id": 32,
+          "name": "Philips 32PFS4132",
+          "model": "32PFS4132",
+          "category": {
+            "id": 6,
+            "name": "Tvs"
+          },
+                "images": [
+                    {
+                        "id": 1,
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "description": "manual description"m
+                        "url": "some url"
+                    },
+                    ...
+                ]
+        },
+        ...
+        ]
+
+---
 ## Category's APIs
 
 **Create a Category**
