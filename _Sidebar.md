@@ -19,6 +19,7 @@
 * [Retrieve Products By Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-products-by-category)
 * [Search Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#search-products)
 * [Retrieve Product By Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id)
+* [Latest 10 Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#latest-10-products)
 
 ### Category's APIs
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
