@@ -168,7 +168,7 @@
             "token": "asj5g7126"
         }
 ---
-**Badge**
+**Add/Remove Badge**
 ---
 * **URL** `http://localhost:8080/api/consumer/badge`
 * **Method:** `POST`
