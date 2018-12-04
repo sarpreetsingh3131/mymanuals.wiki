@@ -168,6 +168,30 @@
             "token": "asj5g7126"
         }
 ---
+**Badge**
+---
+* **URL** `http://localhost:8080/api/consumer/badge`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, `Authorization: <token>`
+* **Body:**
+        {
+	    "badge": true,
+	    "productId": 1
+        }
+* **Response:**
+       
+        {
+            "id": 1,
+            "name": "product1",
+            "model": "123",
+            "category": {
+                "id": 1,
+                "name": "category"
+            },
+            "images": [],
+            "manuals": []
+        }
+---
 ## Product's APIs
 
 **Create a Product**
