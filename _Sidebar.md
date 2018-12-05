@@ -20,6 +20,8 @@
 * [Retrieve Product By Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id)
 * [Retrieve 10 Latest Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-10-latest-products)
 * [Add/Remove Badge](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#addremove-badge)
+* [Delete image by image id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-image-by-image-id)
+* [Delete manual by image id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-manual-by-manual-id)
 
 ### Category's APIs
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
