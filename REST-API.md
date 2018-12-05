@@ -436,7 +436,7 @@
 * **Method:** `DELETE`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Response:**
-1
+
         {
             "id": 1,
             "name": "Samsung 4K Smart TV",
