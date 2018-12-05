@@ -404,7 +404,6 @@
 * **Method:** `DELETE`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Response:**  
-        [
             {
                 "id": 32,
                 "name": "Philips 32PFS4132",
@@ -428,9 +427,7 @@
                     },
                     ...
                 ]
-            },
-            ...
-        ]
+            }
 ---
 **Delete manual by manual id**
 ---
@@ -438,7 +435,6 @@
 * **Method:** `DELETE`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Response:**
-        [
             {
                 "id": 32,
                 "name": "Philips 32PFS4132",
@@ -462,9 +458,7 @@
                     },
                     ...
                 ]
-            },
-            ...
-        ]
+            }
 ---
 ## Category's APIs
 
