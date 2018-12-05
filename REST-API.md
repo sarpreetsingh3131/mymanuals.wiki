@@ -396,6 +396,77 @@
             "categoryId": 1,
             "hasBadge": true
         }
+
+---
+**Delete image by id**
+---
+* **URL** `http://localhost:8080/api/product/image/{id}`
+* **Method:** `DELETE`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Response:**
+    Updated product without the image
+        [
+            {
+                "id": 32,
+                "name": "Philips 32PFS4132",
+                "model": "32PFS4132",
+                "category": {
+                    "id": 6,
+                    "name": "Tvs"
+                },
+                "images": [
+                    {
+                        "id": 1,
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "description": "manual description"m
+                        "url": "some url"
+                    },
+                    ...
+                ]
+            },
+            ...
+        ]
+---
+**Delete manual by id**
+---
+* **URL** `http://localhost:8080/api/product/manual/{id}`
+* **Method:** `DELETE`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Response:**
+    Updated product without the manual
+        [
+            {
+                "id": 32,
+                "name": "Philips 32PFS4132",
+                "model": "32PFS4132",
+                "category": {
+                    "id": 6,
+                    "name": "Tvs"
+                },
+                "images": [
+                    {
+                        "id": 1,
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "description": "manual description"m
+                        "url": "some url"
+                    },
+                    ...
+                ]
+            },
+            ...
+        ]
 ---
 ## Category's APIs
 
