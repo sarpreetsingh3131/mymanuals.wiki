@@ -398,7 +398,7 @@
         }
 
 ---
-**Delete image by id**
+**Delete image by image id**
 ---
 * **URL** `http://localhost:8080/api/product/image/{id}`
 * **Method:** `DELETE`
@@ -433,7 +433,7 @@
             ...
         ]
 ---
-**Delete manual by id**
+**Delete manual by manual id**
 ---
 * **URL** `http://localhost:8080/api/product/manual/{id}`
 * **Method:** `DELETE`
