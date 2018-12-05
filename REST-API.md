@@ -403,7 +403,7 @@
 * **URL** `http://localhost:8080/api/product/image/{id}`
 * **Method:** `DELETE`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
-* **Response:**  Updated product without the image
+* **Response:**  
         [
             {
                 "id": 32,
@@ -438,7 +438,6 @@
 * **Method:** `DELETE`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Response:**
-    Updated product without the manual
         [
             {
                 "id": 32,
