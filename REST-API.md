@@ -167,38 +167,7 @@
         {
             "token": "asj5g7126"
         }
----
-**Add/Remove Badge**
----
-* **URL** `http://localhost:8080/api/consumer/badge`
-* **Method:** `POST`
-* **Headers:** `Content-Type: application/json, Authorization: <token>`
-* **Body:**
-        
-        {
-            "badge": true,
-            "productId": 1
-        }
-* **Response:**
-       
-        {
-            "name": "Samsung 4K Smart TV",
-            "model": "UE55F8000AFXZ",
-            "images: [
-                {
-                    "data": "base64 data"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "description": "manual description",
-                    "data": "base64 data"
-                },
-                ...
-            ]
-            "categoryId": 1
-        }
+
 ---
 ## Product's APIs
 
@@ -317,7 +286,8 @@
             "category": {
                 "id": 1,
                 "name": "tv"
-            }
+            },
+            "hasBadge": false
         }
 ---
 
@@ -389,6 +359,43 @@
             ...
         ]
 
+---
+**Add/Remove Badge**
+---
+* **URL** `http://localhost:8080/api/product/badge`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+        
+        {
+            "badge": true,
+            "productId": 1
+        }
+
+        ("badge": true - means that consumer likes the product,
+         "badge": false - means that consumer unlikes the product)
+
+* **Response:**
+       
+        {
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "images: [
+                {
+                    "data": "base64 data"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "description": "manual description",
+                    "data": "base64 data"
+                },
+                ...
+            ]
+            "categoryId": 1,
+            "hasBadge": true
+        }
 ---
 ## Category's APIs
 
