@@ -403,31 +403,32 @@
 * **URL** `http://localhost:8080/api/product/image/{id}`
 * **Method:** `DELETE`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
-* **Response:**  
-            {
-                "id": 32,
-                "name": "Philips 32PFS4132",
-                "model": "32PFS4132",
-                "category": {
-                    "id": 6,
-                    "name": "Tvs"
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "images": [
+                {
+                    "id": 1,
+                    "url": "some url"
                 },
-                "images": [
-                    {
-                        "id": 1,
-                        "url": "some url"
-                    },
-                    ...
-                ],
-                "manuals": [
-                    {
-                        "id": 1,
-                        "description": "manual description"m
-                        "url": "some url"
-                    },
-                    ...
-                ]
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ]
+            "category": {
+                "id": 1,
+                "name": "tv"
             }
+        }
 ---
 **Delete manual by manual id**
 ---
