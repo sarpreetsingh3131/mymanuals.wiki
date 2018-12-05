@@ -12,7 +12,6 @@
 ### Consumer's API
 * [Sign Up](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#sign-up)
 * [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-2)
-* [Add/Remove Badge](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#addremove-badge)
 
 ### Product's API
 * [Create a Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-product)
@@ -20,6 +19,7 @@
 * [Search Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#search-products)
 * [Retrieve Product By Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id)
 * [Retrieve 10 Latest Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-10-latest-products)
+* [Add/Remove Badge](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#addremove-badge)
 
 ### Category's APIs
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
