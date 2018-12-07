@@ -2,26 +2,29 @@
 * [Create a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-company)
 * [Retrieve a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-company)
 * [Retrieve Companies](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-companies)
-* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login)
+* [Login as Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-as-company)
 
 ### Representative's APIs
 * [Create a Representative](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-representative)
 * [Retrieve Representatives](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-representatives)
-* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-1)
+* [Login as Representative](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-as-representative)
 
 ### Consumer's API
 * [Sign Up](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#sign-up)
-* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-2)
+* [Login as Consumer](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-as-consumer)
+* [Retrieve Consumer's Profile](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-consumers-profile)
+
 
 ### Product's API
 * [Create a Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-product)
 * [Retrieve Products By Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-products-by-category)
+* [Retrieve Product By Id (Unauthorized)](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id-unauthorized)
+* [Retrieve Product By Id (Authorized)](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id-authorized)
 * [Search Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#search-products)
-* [Retrieve Product By Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id)
 * [Retrieve 10 Latest Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-10-latest-products)
 * [Add/Remove Badge](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#addremove-badge)
-* [Delete image by image id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-image-by-image-id)
-* [Delete manual by image id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-manual-by-manual-id)
+* [Delete Products' Image](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-products-image)
+* [Delete Product's Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-products-manual)
 
 ### Category's APIs
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
