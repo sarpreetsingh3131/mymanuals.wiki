@@ -1,5 +1,5 @@
 ## Company's APIs
-
+---
 **Create a Company**
 ---
 * **URL** `http://localhost:8080/api/company`
@@ -54,7 +54,7 @@
             ...
         ]
 ---
-**Login**
+**Login as Company**
 ---
 * **URL** `http://localhost:8080/api/company/login`
 * **Method:** `PUT`
@@ -68,11 +68,11 @@
 * **Response:**
 
         {
-            "token": "asj5g7126"
+            "token": "some token"
         }
 ---
 ## Representative's API
-
+---
 **Create a Representative**
 ---
 * **URL** `http://localhost:8080/api/representative`
@@ -111,7 +111,7 @@
             ...
         ]
 ---
-**Login**
+**Login as Representative**
 ---
 * **URL** `http://localhost:8080/api/representative/login`
 * **Method:** `PUT`
@@ -125,11 +125,11 @@
 * **Response:**
         
         {
-            "token": "asj5g7126"
+            "token": "some token"
         }
 ---
 ## Consumer's APIs
-
+---
 **Sign Up**
 ---
 * **URL** `http://localhost:8080/api/consumer/signup`
@@ -140,7 +140,8 @@
         {
             "name": "john",
             "username": "john3192",
-            "password": "mymanuals"
+            "password": "mymanuals",
+            "email": "some email"
         }
 * **Response:**
         
@@ -148,10 +149,11 @@
             "id": 23842834,
             "name": "john",
             "username": "john31",
-            "password": "mypassoword"
+            "password": "mypassoword",
+            "email": "some email"
         }
 ---
-**Login**
+**Login as Consumer**
 ---
 * **URL** `http://localhost:8080/api/consumer/login`
 * **Method:** `PUT`
@@ -165,12 +167,26 @@
 * **Response:**
         
         {
-            "token": "asj5g7126"
+            "token": "some token"
         }
+---
+**Retrieve Consumer's Profile**
+---
+* **URL** `http://localhost:8080/api/consumer/profile`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
 
+        {
+            "id": 23842834,
+            "name": "john",
+            "username": "john31",
+            "password": "mypassoword",
+            "email": "some email"
+        }
 ---
 ## Product's APIs
-
+---
 **Create a Product**
 ---
 * **URL** `http://localhost:8080/api/product`
@@ -257,11 +273,42 @@
             ...
         ]
 ---
-
-**Retrieve Product By Id**
+**Retrieve Product By Id (Unauthorized)**
 ---
 * **URL** `http://localhost:8080/api/product/{id}`
 * **Method:** `GET`
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "images": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ]
+            "category": {
+                "id": 1,
+                "name": "tv"
+            }
+        }
+---
+**Retrieve Product By Id (Authorized)**
+---
+* **URL** `http://localhost:8080/api/product/{id}`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
 * **Response:**
 
         {
@@ -290,7 +337,6 @@
             "hasBadge": false
         }
 ---
-
 **Search Products**
 ---
 * **URL** `http://localhost:8080/api/product?search=<query>`
@@ -371,10 +417,7 @@
             "badge": true,
             "productId": 1
         }
-
-        ("badge": true - means that consumer likes the product,
-         "badge": false - means that consumer unlikes the product)
-
+**NOTE:** Set true when badge is added, and false when removed        
 * **Response:**
        
         {
@@ -393,12 +436,15 @@
                 },
                 ...
             ]
-            "categoryId": 1,
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
             "hasBadge": true
         }
 
 ---
-**Delete image by image id**
+**Delete Products' Image**
 ---
 * **URL** `http://localhost:8080/api/product/image/{id}`
 * **Method:** `DELETE`
@@ -430,7 +476,7 @@
             }
         }
 ---
-**Delete manual by manual id**
+**Delete Product's Manual**
 ---
 * **URL** `http://localhost:8080/api/product/manual/{id}`
 * **Method:** `DELETE`
@@ -463,7 +509,7 @@
         }
 ---
 ## Category's APIs
-
+---
 **Create a Category**
 ---
 * **URL** `http://localhost:8080/api/category`
