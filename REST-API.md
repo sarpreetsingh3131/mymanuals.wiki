@@ -6,7 +6,7 @@
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
-        
+
         {
             "name": "apple",
             "description": "electronic devices company",
@@ -14,7 +14,7 @@
             "password": "mypassword"
         }
 * **Response:**
-        
+
         {
             "id": 1738,
             "name": "apple",
@@ -28,7 +28,7 @@
 * **URL** `http://localhost:8080/api/company/{companyId}`
 * **Method:** `GET`
 * **Response:**
-        
+
         {
             "id": 1738,
             "name": "apple",
@@ -60,7 +60,7 @@
 * **Method:** `PUT`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
-        
+
         {
             "username": "john3192",
             "password": "mymanuals"
@@ -79,14 +79,14 @@
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
-        
+
         {
             "name": "john",
             "username": "john31",
             "password": "mypassoword"
         }
 * **Response:**
-        
+
         {
             "id": 23842834,
             "name": "john",
@@ -117,13 +117,13 @@
 * **Method:** `PUT`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
-        
+
         {
             "username": "john3192",
             "password": "mymanuals"
         }
 * **Response:**
-        
+
         {
             "token": "some token"
         }
@@ -136,7 +136,7 @@
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
-        
+
         {
             "name": "john",
             "username": "john3192",
@@ -144,13 +144,14 @@
             "email": "some email"
         }
 * **Response:**
-        
+
         {
             "id": 23842834,
             "name": "john",
             "username": "john31",
             "password": "mypassoword",
-            "email": "some email"
+            "email": "some email",
+            "subsription": false
         }
 ---
 **Login as Consumer**
@@ -159,13 +160,13 @@
 * **Method:** `PUT`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
-        
+
         {
             "username": "john3192",
             "password": "mymanuals"
         }
 * **Response:**
-        
+
         {
             "token": "some token"
         }
@@ -182,7 +183,29 @@
             "name": "john",
             "username": "john31",
             "password": "mypassoword",
-            "email": "some email"
+            "email": "some email",
+            "subscription": false
+        }
+---
+**Subscribe/Unsubscribe**
+---
+* **URL** `http://localhost:8080/api/consumer/subscription`
+* **Method:** `PUT`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+
+        {
+            "subscription": true
+        }
+* **Response:**
+
+        {
+            "id": 23842834,
+            "name": "john",
+            "username": "john31",
+            "password": "mypassoword",
+            "email": "some email",
+            "subscription": true
         }
 ---
 ## Product's APIs
@@ -193,13 +216,16 @@
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
-        
+
         {
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images: [
+            "primaryImage: {
+                "data": "base64 data"
+            },
+            "secondaryImages": [
                 {
-                    "data": "base64 data"
+                    "data": "base 64 data"
                 },
                 ...
             ],
@@ -209,7 +235,7 @@
                     "data": "base64 data"
                 },
                 ...
-            ]
+            ],
             "categoryId": 1
         }
 * **Response:**
@@ -218,7 +244,11 @@
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images": [
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
                 {
                     "id": 1,
                     "url": "some url"
@@ -232,48 +262,52 @@
                     "url": "some url"
                 },
                 ...
-            ]
+            ],
             "category": {
                 "id": 1,
                 "name": "tv"
             }
         }
 ---
-**Retrieve Products By Category**
+**Retrieve Products by Category**
 ---
 * **URL** `http://localhost:8080/api/product/category/{categoryId}`
 * **Method:** `GET`
 * **Response:**
 
         [
-            {
-                "id": 1,
-                "name": "Samsung 4K Smart TV",
-                "model": "UE55F8000AFXZ",
-                "images": [
-                    {
-                        "id": 1,
-                        "url": "some url"
-                    },
-                    ...
-                ],
-                "manuals": [
-                    {
-                        "id": 1,
-                        "description": "manual description"m
-                        "url": "some url"
-                    },
-                    ...
-                ]
-                "category": {
-                    "id": 1,
-                    "name": "tv"
-                }
-            },
-            ...
+             {
+                 "id": 1,
+                 "name": "Samsung 4K Smart TV",
+                 "model": "UE55F8000AFXZ",
+                 "primaryImage": {
+                     "id": 22,
+                     "url: "some url"
+                 },
+                 "secondaryImages": [
+                     {
+                         "id": 1,
+                         "url": "some url"
+                     },
+                     ...
+                 ],
+                 "manuals": [
+                     {
+                         "id": 1,
+                         "description": "manual description"m
+                         "url": "some url"
+                     },
+                     ...
+                 ],
+                 "category": {
+                     "id": 1,
+                     "name": "tv"
+                 }
+             },
+             ...
         ]
 ---
-**Retrieve Product By Id (Unauthorized)**
+**Retrieve Product by Id (Unauthorized)**
 ---
 * **URL** `http://localhost:8080/api/product/{id}`
 * **Method:** `GET`
@@ -283,7 +317,11 @@
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images": [
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
                 {
                     "id": 1,
                     "url": "some url"
@@ -297,14 +335,14 @@
                     "url": "some url"
                 },
                 ...
-            ]
+            ],
             "category": {
                 "id": 1,
                 "name": "tv"
             }
         }
 ---
-**Retrieve Product By Id (Authorized)**
+**Retrieve Product by Id (Authorized)**
 ---
 * **URL** `http://localhost:8080/api/product/{id}`
 * **Method:** `GET`
@@ -315,7 +353,11 @@
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images": [
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
                 {
                     "id": 1,
                     "url": "some url"
@@ -329,7 +371,7 @@
                     "url": "some url"
                 },
                 ...
-            ]
+            ],
             "category": {
                 "id": 1,
                 "name": "tv"
@@ -348,7 +390,11 @@
                 "id": 1,
                 "name": "Samsung 4K Smart TV",
                 "model": "UE55F8000AFXZ",
-                "images": [
+                "primaryImage": {
+                    "id": 22,
+                    "url: "some url"
+                },
+                "secondaryImages": [
                     {
                         "id": 1,
                         "url": "some url"
@@ -362,7 +408,7 @@
                         "url": "some url"
                     },
                     ...
-                ]
+                ],
                 "category": {
                     "id": 1,
                     "name": "tv"
@@ -379,14 +425,14 @@
 
         [
             {
-                "id": 32,
-                "name": "Philips 32PFS4132",
-                "model": "32PFS4132",
-                "category": {
-                    "id": 6,
-                    "name": "Tvs"
+                "id": 1,
+                "name": "Samsung 4K Smart TV",
+                "model": "UE55F8000AFXZ",
+                "primaryImage": {
+                    "id": 22,
+                    "url: "some url"
                 },
-                "images": [
+                "secondaryImages": [
                     {
                         "id": 1,
                         "url": "some url"
@@ -400,7 +446,11 @@
                         "url": "some url"
                     },
                     ...
-                ]
+                ],
+                "category": {
+                    "id": 1,
+                    "name": "tv"
+                }
             },
             ...
         ]
@@ -412,50 +462,22 @@
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
-        
+
         {
             "badge": true,
             "productId": 1
         }
-**NOTE:** Set true when badge is added, and false when removed        
-* **Response:**
-       
-        {
-            "name": "Samsung 4K Smart TV",
-            "model": "UE55F8000AFXZ",
-            "images: [
-                {
-                    "data": "base64 data"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "description": "manual description",
-                    "data": "base64 data"
-                },
-                ...
-            ]
-            "category": {
-                "id": 1,
-                "name": "tv"
-            },
-            "hasBadge": true
-        }
-
----
-**Delete Products' Image**
----
-* **URL** `http://localhost:8080/api/product/image/{id}`
-* **Method:** `DELETE`
-* **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Response:**
 
         {
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images": [
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
                 {
                     "id": 1,
                     "url": "some url"
@@ -469,7 +491,44 @@
                     "url": "some url"
                 },
                 ...
-            ]
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "hasBadge": true
+        }
+---
+**Delete Products' Image**
+---
+* **URL** `http://localhost:8080/api/product/image/{id}`
+* **Method:** `DELETE`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ],
             "category": {
                 "id": 1,
                 "name": "tv"
@@ -487,7 +546,11 @@
             "id": 1,
             "name": "Samsung 4K Smart TV",
             "model": "UE55F8000AFXZ",
-            "images": [
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
                 {
                     "id": 1,
                     "url": "some url"
@@ -501,7 +564,7 @@
                     "url": "some url"
                 },
                 ...
-            ]
+            ],
             "category": {
                 "id": 1,
                 "name": "tv"
@@ -516,12 +579,12 @@
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
-        
+
         {
             "name": "phones"
         }
 * **Response:**
-        
+
         {
             "id": 1,
             "name": "phones"
@@ -532,7 +595,7 @@
 * **URL** `http://localhost:8080/api/category/{categoryId}`
 * **Method:** `GET`
 * **Response:**
-        
+
         {
             "id": 1,
             "name": "phones"
