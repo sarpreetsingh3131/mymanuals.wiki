@@ -98,7 +98,7 @@
 ---
 ## Company's APIs
 ---
-**Login as Company**
+**Login**
 ---
 * **URL** `http://localhost:8080/api/company/login`
 * **Method:** `PUT`
@@ -179,7 +179,7 @@
             "subsription": false
         }
 ---
-**Login as Consumer**
+**Login**
 ---
 * **URL** `http://localhost:8080/api/consumer/login`
 * **Method:** `PUT`
@@ -396,7 +396,7 @@
 ---
 ## Representative's APIs
 ---
-**Login as Representative**
+**Login**
 ---
 * **URL** `http://localhost:8080/api/representative/login`
 * **Method:** `PUT`
