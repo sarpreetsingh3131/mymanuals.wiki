@@ -259,7 +259,8 @@
                 {
                     "id": 1,
                     "description": "manual description"m
-                    "url": "some url"
+                    "url": "some url",
+                    "rating": 2.4
                 },
                 ...
             ],
@@ -301,7 +302,8 @@
                 {
                     "id": 1,
                     "description": "manual description"m
-                    "url": "some url"
+                    "url": "some url",
+                    "rating": 2.4
                 },
                 ...
             ],
@@ -338,7 +340,8 @@
                 {
                     "id": 1,
                     "description": "manual description"m
-                    "url": "some url"
+                    "url": "some url",
+                    "rating": 2.4
                 },
                 ...
             ],
@@ -351,7 +354,7 @@
 ---
 **Rate a Manual**
 ---
-* **URL** `http://localhost:8080/api/product/rate`
+* **URL** `http://localhost:8080/api/product/rating`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
@@ -360,7 +363,6 @@
             "manualId": 1,
             "rating": 5
         }
-
 * **Response:**
 
         {
@@ -462,7 +464,8 @@
                 {
                     "id": 1,
                     "description": "manual description"m
-                    "url": "some url"
+                    "url": "some url",
+                    "rating": 0
                 },
                 ...
             ],
@@ -498,7 +501,8 @@
                 {
                     "id": 1,
                     "description": "manual description"m
-                    "url": "some url"
+                    "url": "some url",
+                    "rating": 2.4
                 },
                 ...
             ],
@@ -534,7 +538,8 @@
                 {
                     "id": 1,
                     "description": "manual description"m
-                    "url": "some url"
+                    "url": "some url",
+                    "rating": 2.4
                 },
                 ...
             ],
@@ -571,7 +576,8 @@
                     {
                         "id": 1,
                         "description": "manual description"m
-                        "url": "some url"
+                        "url": "some url",
+                        "rating": 2.4
                     },
                     ...
                 ],
@@ -612,7 +618,8 @@
                      {
                          "id": 1,
                          "description": "manual description"m
-                         "url": "some url"
+                         "url": "some url",
+                         "rating": 2.4
                      },
                      ...
                  ],
@@ -649,7 +656,8 @@
                 {
                     "id": 1,
                     "description": "manual description"m
-                    "url": "some url"
+                    "url": "some url",
+                    "rating": 2.4
                 },
                 ...
             ],
@@ -685,7 +693,8 @@
                     {
                         "id": 1,
                         "description": "manual description"m
-                        "url": "some url"
+                        "url": "some url",
+                        "rating": 2.4
                     },
                     ...
                 ],
@@ -723,7 +732,8 @@
                     {
                         "id": 1,
                         "description": "manual description"m
-                        "url": "some url"
+                        "url": "some url",
+                        "rating": 2.4
                     },
                     ...
                 ],
