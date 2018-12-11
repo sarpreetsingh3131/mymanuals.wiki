@@ -351,7 +351,7 @@
 ---
 **Rate a Manual**
 ---
-* **URL** `http://localhost:8080/api/manual/rate`
+* **URL** `http://localhost:8080/api/product/rate`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
