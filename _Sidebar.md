@@ -31,3 +31,6 @@
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
 * [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-category)
 * [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-categories)
+
+### Material's APIs
+* [Rate a manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#rate-a-manual)
