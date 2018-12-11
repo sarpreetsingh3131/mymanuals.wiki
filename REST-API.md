@@ -614,3 +614,51 @@
             },
             ...
         ]
+
+---
+## Manual's APIs
+---
+**Rate a manual**
+---
+* **URL** `http://localhost:8080/api/manual/rate`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+
+        {
+            "manualId": 1,
+	    "rating": 5
+        }
+
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"
+                    "url": "some url",
+                    "rating": 5
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "hasBadge": true
+        }
