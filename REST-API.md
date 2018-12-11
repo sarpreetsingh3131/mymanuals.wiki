@@ -1,4 +1,4 @@
-## Company's APIs
+## System Admin's APIs
 ---
 **Create a Company**
 ---
@@ -54,6 +54,50 @@
             ...
         ]
 ---
+**Create a Category**
+---
+* **URL** `http://localhost:8080/api/category`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+
+        {
+            "name": "phones"
+        }
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "phones"
+        }
+---
+**Retrieve a Category**
+---
+* **URL** `http://localhost:8080/api/category/{categoryId}`
+* **Method:** `GET`
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "phones"
+        }
+---
+**Retrieve Categories**
+---
+* **URL** `http://localhost:8080/api/category`
+* **Method:** `GET`
+* **Response:**
+
+        [
+            {
+                "id": 1,
+                "name": "phones"
+            },
+            ...
+        ]
+---
+## Company's APIs
+---
 **Login as Company**
 ---
 * **URL** `http://localhost:8080/api/company/login`
@@ -70,8 +114,6 @@
         {
             "token": "some token"
         }
----
-## Representative's API
 ---
 **Create a Representative**
 ---
@@ -110,23 +152,6 @@
             },
             ...
         ]
----
-**Login as Representative**
----
-* **URL** `http://localhost:8080/api/representative/login`
-* **Method:** `PUT`
-* **Headers:** `Content-Type: application/json`
-* **Body:**
-
-        {
-            "username": "john3192",
-            "password": "mymanuals"
-        }
-* **Response:**
-
-        {
-            "token": "some token"
-        }
 ---
 ## Consumer's APIs
 ---
@@ -171,7 +196,7 @@
             "token": "some token"
         }
 ---
-**Retrieve Consumer's Profile**
+**Retrieve Profile**
 ---
 * **URL** `http://localhost:8080/api/consumer/profile`
 * **Method:** `GET`
@@ -208,7 +233,185 @@
             "subscription": true
         }
 ---
-## Product's APIs
+**Retrieve Interested Products**
+---
+* **URL** `http://localhost:8080/api/consumer/products`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            }
+        }
+---
+**Add/Remove Badge**
+---
+* **URL** `http://localhost:8080/api/product/badge`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+
+        {
+            "badge": true,
+            "productId": 1
+        }
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "hasBadge": true
+        }
+---
+**Retrieve Product by Id**
+---
+* **URL** `http://localhost:8080/api/product/{id}`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "hasBadge": false
+        }
+---
+**Rate a Manual**
+---
+* **URL** `http://localhost:8080/api/manual/rate`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+
+        {
+            "manualId": 1,
+            "rating": 5
+        }
+
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"
+                    "url": "some url",
+                    "rating": 5
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "hasBadge": true
+        }
+---
+## Representative's APIs
+---
+**Login as Representative**
+---
+* **URL** `http://localhost:8080/api/representative/login`
+* **Method:** `PUT`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+
+        {
+            "username": "john3192",
+            "password": "mymanuals"
+        }
+* **Response:**
+
+        {
+            "token": "some token"
+        }
 ---
 **Create a Product**
 ---
@@ -269,6 +472,120 @@
             }
         }
 ---
+**Delete Products' Image**
+---
+* **URL** `http://localhost:8080/api/product/image/{id}`
+* **Method:** `DELETE`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            }
+        }
+---
+**Delete Product's Manual**
+---
+* **URL** `http://localhost:8080/api/product/manual/{id}`
+* **Method:** `DELETE`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"m
+                    "url": "some url"
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            }
+        }
+---
+**Retrieve Products with Selection**
+---
+* **URL** `http://localhost:8080/api/product/selection`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
+
+        [
+             {
+                "id": 1,
+                "name": "Samsung 4K Smart TV",
+                "model": "UE55F8000AFXZ",
+                "primaryImage": {
+                    "id": 22,
+                    "url: "some url"
+                },
+                "secondaryImages": [
+                    {
+                        "id": 1,
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "description": "manual description"m
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "category": {
+                    "id": 1,
+                    "name": "tv"
+                },
+                "selection": 3
+             },
+             ...
+        ]
+---
+## Public APIs
+---
 **Retrieve Products by Category**
 ---
 * **URL** `http://localhost:8080/api/product/category/{categoryId}`
@@ -307,7 +624,7 @@
              ...
         ]
 ---
-**Retrieve Product by Id (Unauthorized)**
+**Retrieve Product by Id**
 ---
 * **URL** `http://localhost:8080/api/product/{id}`
 * **Method:** `GET`
@@ -340,43 +657,6 @@
                 "id": 1,
                 "name": "tv"
             }
-        }
----
-**Retrieve Product by Id (Authorized)**
----
-* **URL** `http://localhost:8080/api/product/{id}`
-* **Method:** `GET`
-* **Headers:** `Authorization: <token>`
-* **Response:**
-
-        {
-            "id": 1,
-            "name": "Samsung 4K Smart TV",
-            "model": "UE55F8000AFXZ",
-            "primaryImage": {
-                "id": 22,
-                "url: "some url"
-            },
-            "secondaryImages": [
-                {
-                    "id": 1,
-                    "url": "some url"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "id": 1,
-                    "description": "manual description"m
-                    "url": "some url"
-                },
-                ...
-            ],
-            "category": {
-                "id": 1,
-                "name": "tv"
-            },
-            "hasBadge": false
         }
 ---
 **Search Products**
@@ -454,211 +734,4 @@
             },
             ...
         ]
-
 ---
-**Add/Remove Badge**
----
-* **URL** `http://localhost:8080/api/product/badge`
-* **Method:** `POST`
-* **Headers:** `Content-Type: application/json, Authorization: <token>`
-* **Body:**
-
-        {
-            "badge": true,
-            "productId": 1
-        }
-* **Response:**
-
-        {
-            "id": 1,
-            "name": "Samsung 4K Smart TV",
-            "model": "UE55F8000AFXZ",
-            "primaryImage": {
-                "id": 22,
-                "url: "some url"
-            },
-            "secondaryImages": [
-                {
-                    "id": 1,
-                    "url": "some url"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "id": 1,
-                    "description": "manual description"m
-                    "url": "some url"
-                },
-                ...
-            ],
-            "category": {
-                "id": 1,
-                "name": "tv"
-            },
-            "hasBadge": true
-        }
----
-**Delete Products' Image**
----
-* **URL** `http://localhost:8080/api/product/image/{id}`
-* **Method:** `DELETE`
-* **Headers:** `Content-Type: application/json, Authorization: <token>`
-* **Response:**
-
-        {
-            "id": 1,
-            "name": "Samsung 4K Smart TV",
-            "model": "UE55F8000AFXZ",
-            "primaryImage": {
-                "id": 22,
-                "url: "some url"
-            },
-            "secondaryImages": [
-                {
-                    "id": 1,
-                    "url": "some url"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "id": 1,
-                    "description": "manual description"m
-                    "url": "some url"
-                },
-                ...
-            ],
-            "category": {
-                "id": 1,
-                "name": "tv"
-            }
-        }
----
-**Delete Product's Manual**
----
-* **URL** `http://localhost:8080/api/product/manual/{id}`
-* **Method:** `DELETE`
-* **Headers:** `Content-Type: application/json, Authorization: <token>`
-* **Response:**
-
-        {
-            "id": 1,
-            "name": "Samsung 4K Smart TV",
-            "model": "UE55F8000AFXZ",
-            "primaryImage": {
-                "id": 22,
-                "url: "some url"
-            },
-            "secondaryImages": [
-                {
-                    "id": 1,
-                    "url": "some url"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "id": 1,
-                    "description": "manual description"m
-                    "url": "some url"
-                },
-                ...
-            ],
-            "category": {
-                "id": 1,
-                "name": "tv"
-            }
-        }
----
-## Category's APIs
----
-**Create a Category**
----
-* **URL** `http://localhost:8080/api/category`
-* **Method:** `POST`
-* **Headers:** `Content-Type: application/json`
-* **Body:**
-
-        {
-            "name": "phones"
-        }
-* **Response:**
-
-        {
-            "id": 1,
-            "name": "phones"
-        }
----
-**Retrieve a Category**
----
-* **URL** `http://localhost:8080/api/category/{categoryId}`
-* **Method:** `GET`
-* **Response:**
-
-        {
-            "id": 1,
-            "name": "phones"
-        }
----
-**Retrieve Categories**
----
-* **URL** `http://localhost:8080/api/category`
-* **Method:** `GET`
-* **Response:**
-
-        [
-            {
-                "id": 1,
-                "name": "phones"
-            },
-            ...
-        ]
-
----
-## Manual's APIs
----
-**Rate a manual**
----
-* **URL** `http://localhost:8080/api/manual/rate`
-* **Method:** `POST`
-* **Headers:** `Content-Type: application/json`
-* **Body:**
-
-        {
-            "manualId": 1,
-	    "rating": 5
-        }
-
-* **Response:**
-
-        {
-            "id": 1,
-            "name": "Samsung 4K Smart TV",
-            "model": "UE55F8000AFXZ",
-            "primaryImage": {
-                "id": 22,
-                "url: "some url"
-            },
-            "secondaryImages": [
-                {
-                    "id": 1,
-                    "url": "some url"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "id": 1,
-                    "description": "manual description"
-                    "url": "some url",
-                    "rating": 5
-                },
-                ...
-            ],
-            "category": {
-                "id": 1,
-                "name": "tv"
-            },
-            "hasBadge": true
-        }
