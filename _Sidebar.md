@@ -8,13 +8,15 @@
 
 
 ### Company's APIs
-* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login)
+* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-in)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-out)
 * [Create a Representative](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-representative)
 * [Retrieve Representatives](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-representatives)
 
 ### Consumer's API
 * [Sign Up](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#sign-up)
-* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-1)
+* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-in-1)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-out-1)
 * [Retrieve Profile](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-profile)
 * [Subscribe/Unsubscribe](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#subscribeunsubscribe)
 * [Retrieve Interested Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-interested-products)
@@ -23,7 +25,8 @@
 * [Rate a Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#rate-a-manual)
 
 ### Representative's APIs
-* [Login](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#login-2)
+* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-in-2)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-out-2)
 * [Create a Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-product)
 * [Delete Products' Image](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-products-image)
 * [Delete Product's Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-products-manual)
