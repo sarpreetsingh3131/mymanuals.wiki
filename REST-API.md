@@ -98,7 +98,7 @@
 ---
 ## Company's APIs
 ---
-**Login**
+**Log In**
 ---
 * **URL** `http://localhost:8080/api/company/login`
 * **Method:** `PUT`
@@ -113,6 +113,17 @@
 
         {
             "token": "some token"
+        }
+---
+**Log Out**
+---
+* **URL** `http://localhost:8080/api/logout`
+* **Method:** `GET`
+* **Headers:** `Authentication: <token>`
+* **Response:**
+
+        {
+            "message": "Logged out successfully"
         }
 ---
 **Create a Representative**
@@ -179,7 +190,7 @@
             "subsription": false
         }
 ---
-**Login**
+**Log In**
 ---
 * **URL** `http://localhost:8080/api/consumer/login`
 * **Method:** `PUT`
@@ -194,6 +205,17 @@
 
         {
             "token": "some token"
+        }
+---
+**Log Out**
+---
+* **URL** `http://localhost:8080/api/logout`
+* **Method:** `GET`
+* **Headers:** `Authentication: <token>`
+* **Response:**
+
+        {
+            "message": "Logged out successfully"
         }
 ---
 **Retrieve Profile**
@@ -398,7 +420,7 @@
 ---
 ## Representative's APIs
 ---
-**Login**
+**Log In**
 ---
 * **URL** `http://localhost:8080/api/representative/login`
 * **Method:** `PUT`
@@ -413,6 +435,17 @@
 
         {
             "token": "some token"
+        }
+---
+**Log Out**
+---
+* **URL** `http://localhost:8080/api/logout`
+* **Method:** `GET`
+* **Headers:** `Authentication: <token>`
+* **Response:**
+
+        {
+            "message": "Logged out successfully"
         }
 ---
 **Create a Product**
