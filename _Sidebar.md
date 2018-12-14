@@ -12,6 +12,8 @@
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-out)
 * [Create a Representative](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-representative)
 * [Retrieve Representatives](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-representatives)
+* [Create a Service Provider](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-service-provider)
+
 
 ### Consumer's API
 * [Sign Up](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#sign-up)
@@ -23,6 +25,8 @@
 * [Add/Remove Badge](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#addremove-badge)
 * [Retrieve Product by Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id)
 * [Rate a Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#rate-a-manual)
+* [Add Note on a Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#add-note-on-a-manual)
+
 
 ### Representative's APIs
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-in-2)
@@ -31,9 +35,18 @@
 * [Delete Products' Image](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-products-image)
 * [Delete Product's Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-products-manual)
 * [Retrieve Products with Selection](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-products-with-selection)
+* [Update Service Provider Authorization](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#update-service-provider-authorization)
+
+
+### Service Provider APIs
+* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-in-3)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-out-3)
+
 
 ### Public APIs
 * [Retrieve Products by Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-products-by-category)
 * [Retrieve Product by Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id-1)
 * [Search Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#search-products)
 * [Retrieve 10 Latest Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-10-latest-products)
+* [Update Manual Views](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#update-manual-views)
+
