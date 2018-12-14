@@ -19,8 +19,7 @@
             "id": 1738,
             "name": "apple",
             "description": "electronic devices company",
-            "username": "apple123",
-            "password": "mypassword"
+            "username": "apple123"
         }
 ---
 **Retrieve a Company**
@@ -33,13 +32,12 @@
             "id": 1738,
             "name": "apple",
             "description": "electronic devices company",
-            "username": "apple123",
-            "password": "mypassword"
+            "username": "apple123"
         }
 ---
 **Retrieve Companies**
 ---
-* **URL** `http://localhost:8080/api/company/`
+* **URL** `http://localhost:8080/api/company`
 * **Method:** `GET`
 * **Response:**
 
@@ -48,8 +46,7 @@
                 "id": 23842834,
                 "name": "apple",
                 "description": "electronic devices company",
-                "username": "apple123",
-                "password": "mypassword"
+                "username": "apple123"
             },
             ...
         ]
@@ -143,8 +140,7 @@
         {
             "id": 23842834,
             "name": "john",
-            "username": "john31",
-            "password": "mypassoword"
+            "username": "john31"
         }
 ---
 **Retrieve Representatives**
@@ -158,11 +154,32 @@
             {
                 "id": 23842834,
                 "name": "john",
-                "username": "john31",
-                "password": "mypassoword"
+                "username": "john31"
             },
             ...
         ]
+---
+**Create a Service Provider**
+---
+* **URL** `http://localhost:8080/api/serviceprovider`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+
+        {
+            "name": "john",
+            "username": "john31",
+            "password": "mypassoword",
+            "authorization": true
+        }
+* **Response:**
+
+        {
+            "id": 23842834,
+            "name": "john",
+            "username": "john31",
+            "authorization": true
+        }
 ---
 ## Consumer's APIs
 ---
@@ -184,8 +201,7 @@
         {
             "id": 23842834,
             "name": "john",
-            "username": "john31",
-            "password": "mypassoword",
+            "username": "john31"
             "email": "some email",
             "subsription": false
         }
@@ -228,8 +244,7 @@
         {
             "id": 23842834,
             "name": "john",
-            "username": "john31",
-            "password": "mypassoword",
+            "username": "john31"
             "email": "some email",
             "subscription": false
         }
@@ -250,7 +265,6 @@
             "id": 23842834,
             "name": "john",
             "username": "john31",
-            "password": "mypassoword",
             "email": "some email",
             "subscription": true
         }
@@ -282,7 +296,8 @@
                     "id": 1,
                     "description": "manual description"m
                     "url": "some url",
-                    "rating": 2.4
+                    "rating": 2.4,
+                    "views": 4
                 },
                 ...
             ],
@@ -325,7 +340,12 @@
                     "id": 1,
                     "description": "manual description"m
                     "url": "some url",
-                    "rating": 2.4
+                    "rating": 2.4,
+                    "views": 4,
+                     "notes": [
+                         "id": 1,
+                         "note": "some note"
+                     ],
                 },
                 ...
             ],
@@ -363,7 +383,12 @@
                     "id": 1,
                     "description": "manual description"m
                     "url": "some url",
-                    "rating": 2.4
+                    "rating": 2.4,
+                    "views": 5,
+                    "notes": [
+                        "id": 1,
+                        "note": "some note"
+                    ],
                 },
                 ...
             ],
@@ -376,7 +401,7 @@
 ---
 **Rate a Manual**
 ---
-* **URL** `http://localhost:8080/api/product/rating`
+* **URL** `http://localhost:8080/api/product/manual/rating`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
@@ -407,7 +432,61 @@
                     "id": 1,
                     "description": "manual description"
                     "url": "some url",
-                    "rating": 5
+                    "rating": 5,
+                    "views": 5,
+                    "notes": [
+                        "id": 1,
+                        "note": "some note"
+                    ],
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "hasBadge": true
+        }
+---
+**Add Note on a Manual**
+---
+* **URL** `http://localhost:8080/api/product/manual/note`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+
+        {
+            "manualId": 1,
+            "note": "some note"
+        }
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description"
+                    "url": "some url",
+                    "rating": 5,
+                    "views": 5,
+                    "notes": [
+                        "id": 1,
+                        "note": "some note"
+                    ],
                 },
                 ...
             ],
@@ -498,7 +577,8 @@
                     "id": 1,
                     "description": "manual description"m
                     "url": "some url",
-                    "rating": 0
+                    "rating": 0,
+                    "views": 0
                 },
                 ...
             ],
@@ -535,7 +615,8 @@
                     "id": 1,
                     "description": "manual description"m
                     "url": "some url",
-                    "rating": 2.4
+                    "rating": 2.4,
+                    "views": 4,
                 },
                 ...
             ],
@@ -572,7 +653,8 @@
                     "id": 1,
                     "description": "manual description"m
                     "url": "some url",
-                    "rating": 2.4
+                    "rating": 2.4,
+                    "views": 3,
                 },
                 ...
             ],
@@ -610,7 +692,8 @@
                         "id": 1,
                         "description": "manual description"m
                         "url": "some url",
-                        "rating": 2.4
+                        "rating": 2.4,
+                        "views": 3,
                     },
                     ...
                 ],
@@ -622,6 +705,46 @@
              },
              ...
         ]
+---
+**Update Service Provider Authorization**
+---
+* **URL** `http://localhost:8080/api/serviceprovider/authorization`
+* **Method:** `PUT`
+* **Headers:** `Authorization: <token>`
+* **Body:**
+
+        {
+            "serviceProviderId": 2,
+            "authorization": true
+
+        }
+* **Response:**
+
+        {
+            "id": 2,
+            "name": "some name",
+            "username": "some username",
+            "authorization": true
+        }
+---
+## Service Provider APIs
+---
+**Log In**
+---
+* **URL** `http://localhost:8080/api/serviceprovider/login`
+* **Method:** `PUT`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+
+        {
+            "username": "john3192",
+            "password": "mymanuals"
+        }
+* **Response:**
+
+        {
+            "token": "some token"
+        }
 ---
 ## Public APIs
 ---
@@ -652,7 +775,8 @@
                          "id": 1,
                          "description": "manual description"m
                          "url": "some url",
-                         "rating": 2.4
+                         "rating": 2.4,
+                         "views": 2
                      },
                      ...
                  ],
@@ -690,7 +814,8 @@
                     "id": 1,
                     "description": "manual description"m
                     "url": "some url",
-                    "rating": 2.4
+                    "rating": 2.4,
+                    "views": 23
                 },
                 ...
             ],
@@ -727,7 +852,8 @@
                         "id": 1,
                         "description": "manual description"m
                         "url": "some url",
-                        "rating": 2.4
+                        "rating": 2.4,
+                        "views": 2
                     },
                     ...
                 ],
@@ -766,7 +892,8 @@
                         "id": 1,
                         "description": "manual description"m
                         "url": "some url",
-                        "rating": 2.4
+                        "rating": 2.4,
+                        "views": 2
                     },
                     ...
                 ],
@@ -777,4 +904,18 @@
             },
             ...
         ]
+---
+**Update Manual Views**
+---
+* **URL** `http://localhost:8080/api/product/manual/view/{manualId}`
+* **Method:** `GET`
+* **Response:**
+
+        {
+            "id": 1,
+            "description": "manual description"m
+            "url": "some url",
+            "rating": 2.4,
+            "views": 2
+        }
 ---
