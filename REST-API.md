@@ -746,6 +746,17 @@
             "token": "some token"
         }
 ---
+**Log Out**
+---
+* **URL** `http://localhost:8080/api/logout`
+* **Method:** `GET`
+* **Headers:** `Authentication: <token>`
+* **Response:**
+
+        {
+            "message": "Logged out successfully"
+        }
+---
 ## Public APIs
 ---
 **Retrieve Products by Category**
