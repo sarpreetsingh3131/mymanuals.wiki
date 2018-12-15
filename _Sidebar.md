@@ -36,6 +36,7 @@
 * [Delete Product's Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#delete-products-manual)
 * [Retrieve Products with Selection](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-products-with-selection)
 * [Update Service Provider Authorization](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#update-service-provider-authorization)
+* [Send emails to Customers](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#send-e-mails-to-customers)
 
 
 ### Service Provider APIs
