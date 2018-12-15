@@ -727,6 +727,25 @@
             "authorization": true
         }
 ---
+**Send e-mails to Customers**
+---
+* **URL** `http://localhost:8080/api/representative/email`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Response:**
+* **Body:**
+
+        {
+            "subject": "the email subject",
+            "body": "the content of the email"
+
+        }
+* **Response:**
+
+        {
+            "send": true
+        }
+---
 ## Service Provider APIs
 ---
 **Log In**
