@@ -743,7 +743,7 @@
 * **Response:**
 
         {
-            "send": true
+            "sent": "emails were sent successfully"
         }
 ---
 ## Service Provider APIs
