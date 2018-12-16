@@ -738,7 +738,6 @@
         {
             "subject": "the email subject",
             "body": "the content of the email"
-
         }
 * **Response:**
 
@@ -787,7 +786,6 @@
         {
             "subject": "the email subject",
             "body": "the content of the email"
-
         }
 * **Response:**
 
