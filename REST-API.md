@@ -727,7 +727,7 @@
             "authorization": true
         }
 ---
-**Send e-mails to Customers**
+**Send Email**
 ---
 * **URL** `http://localhost:8080/api/representative/email`
 * **Method:** `POST`
@@ -743,7 +743,7 @@
 * **Response:**
 
         {
-            "sent": "emails were sent successfully"
+            "message": "Sent successfully"
         }
 ---
 ## Service Provider APIs
@@ -774,6 +774,25 @@
 
         {
             "message": "Logged out successfully"
+        }
+---
+**Send Email**
+---
+* **URL** `http://localhost:8080/api/serviceprovider/email`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Response:**
+* **Body:**
+
+        {
+            "subject": "the email subject",
+            "body": "the content of the email"
+
+        }
+* **Response:**
+
+        {
+            "message": "Sent successfully"
         }
 ---
 ## Public APIs
