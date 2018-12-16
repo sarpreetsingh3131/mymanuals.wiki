@@ -116,7 +116,7 @@
 ---
 * **URL** `http://localhost:8080/api/logout`
 * **Method:** `GET`
-* **Headers:** `Authentication: <token>`
+* **Headers:** `Authorization: <token>`
 * **Response:**
 
         {
@@ -227,7 +227,7 @@
 ---
 * **URL** `http://localhost:8080/api/logout`
 * **Method:** `GET`
-* **Headers:** `Authentication: <token>`
+* **Headers:** `Authorization: <token>`
 * **Response:**
 
         {
@@ -520,7 +520,7 @@
 ---
 * **URL** `http://localhost:8080/api/logout`
 * **Method:** `GET`
-* **Headers:** `Authentication: <token>`
+* **Headers:** `Authorization: <token>`
 * **Response:**
 
         {
@@ -768,7 +768,7 @@
 ---
 * **URL** `http://localhost:8080/api/logout`
 * **Method:** `GET`
-* **Headers:** `Authentication: <token>`
+* **Headers:** `Authorization: <token>`
 * **Response:**
 
         {
