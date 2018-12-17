@@ -2,7 +2,7 @@
 ---
 **Create a Company**
 ---
-* **URL** `http://localhost:8080/api/company`
+* **URL** `http://localhost:8080/api/system-admin/company`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
@@ -24,7 +24,7 @@
 ---
 **Retrieve a Company**
 ---
-* **URL** `http://localhost:8080/api/company/{companyId}`
+* **URL** `http://localhost:8080/api/system-admin/company/{companyId}`
 * **Method:** `GET`
 * **Response:**
 
@@ -37,7 +37,7 @@
 ---
 **Retrieve Companies**
 ---
-* **URL** `http://localhost:8080/api/company`
+* **URL** `http://localhost:8080/api/system-admin/companies`
 * **Method:** `GET`
 * **Response:**
 
@@ -53,7 +53,7 @@
 ---
 **Create a Category**
 ---
-* **URL** `http://localhost:8080/api/category`
+* **URL** `http://localhost:8080/api/system-admin/category`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
@@ -70,7 +70,7 @@
 ---
 **Retrieve a Category**
 ---
-* **URL** `http://localhost:8080/api/category/{categoryId}`
+* **URL** `http://localhost:8080/api/system-admin/category/{categoryId}`
 * **Method:** `GET`
 * **Response:**
 
@@ -81,7 +81,7 @@
 ---
 **Retrieve Categories**
 ---
-* **URL** `http://localhost:8080/api/category`
+* **URL** `http://localhost:8080/api/system-admin/categories`
 * **Method:** `GET`
 * **Response:**
 
@@ -114,7 +114,7 @@
 ---
 **Log Out**
 ---
-* **URL** `http://localhost:8080/api/logout`
+* **URL** `http://localhost:8080/api/company/logout`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
@@ -125,7 +125,7 @@
 ---
 **Create a Representative**
 ---
-* **URL** `http://localhost:8080/api/representative`
+* **URL** `http://localhost:8080/api/company/representative`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
@@ -145,7 +145,7 @@
 ---
 **Retrieve Representatives**
 ---
-* **URL** `http://localhost:8080/api/representative`
+* **URL** `http://localhost:8080/api/company/representatives`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
@@ -161,7 +161,7 @@
 ---
 **Create a Service Provider**
 ---
-* **URL** `http://localhost:8080/api/serviceprovider`
+* **URL** `http://localhost:8080/api/company/service-provider`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
@@ -180,6 +180,23 @@
             "username": "john31",
             "authorization": true
         }
+---
+**Retrieve Service Providers**
+---
+* **URL** `http://localhost:8080/api/company/service-providers`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
+
+        [
+            {
+                "id": 123
+                "name": "john",
+                "username": "john31",
+                "authorization": true
+            },
+            ...
+        ]
 ---
 ## Consumer's APIs
 ---
@@ -225,7 +242,7 @@
 ---
 **Log Out**
 ---
-* **URL** `http://localhost:8080/api/logout`
+* **URL** `http://localhost:8080/api/consumer/logout`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
@@ -309,7 +326,7 @@
 ---
 **Add/Remove Badge**
 ---
-* **URL** `http://localhost:8080/api/product/badge`
+* **URL** `http://localhost:8080/api/consumer/product/badge`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
@@ -358,7 +375,7 @@
 ---
 **Retrieve Product by Id**
 ---
-* **URL** `http://localhost:8080/api/product/{id}`
+* **URL** `http://localhost:8080/api/consumer/product/{id}`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
@@ -401,7 +418,7 @@
 ---
 **Rate a Manual**
 ---
-* **URL** `http://localhost:8080/api/product/manual/rating`
+* **URL** `http://localhost:8080/api/consumer/product/manual/rating`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
@@ -450,7 +467,7 @@
 ---
 **Add Note on a Manual**
 ---
-* **URL** `http://localhost:8080/api/product/manual/note`
+* **URL** `http://localhost:8080/api/consumer/product/manual/note`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
@@ -518,7 +535,7 @@
 ---
 **Log Out**
 ---
-* **URL** `http://localhost:8080/api/logout`
+* **URL** `http://localhost:8080/api/representative/logout`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
@@ -529,7 +546,7 @@
 ---
 **Create a Product**
 ---
-* **URL** `http://localhost:8080/api/product`
+* **URL** `http://localhost:8080/api/representative/product`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Body:**
@@ -590,7 +607,7 @@
 ---
 **Delete Products' Image**
 ---
-* **URL** `http://localhost:8080/api/product/image/{id}`
+* **URL** `http://localhost:8080/api/representative/product/image/{id}`
 * **Method:** `DELETE`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Response:**
@@ -628,7 +645,7 @@
 ---
 **Delete Product's Manual**
 ---
-* **URL** `http://localhost:8080/api/product/manual/{id}`
+* **URL** `http://localhost:8080/api/representative/product/manual/{id}`
 * **Method:** `DELETE`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Response:**
@@ -666,7 +683,7 @@
 ---
 **Retrieve Products with Selection**
 ---
-* **URL** `http://localhost:8080/api/product/selection`
+* **URL** `http://localhost:8080/api/representative/products/selection`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
@@ -708,7 +725,7 @@
 ---
 **Update Service Provider Authorization**
 ---
-* **URL** `http://localhost:8080/api/serviceprovider/authorization`
+* **URL** `http://localhost:8080/api/representative/service-provider/authorization`
 * **Method:** `PUT`
 * **Headers:** `Authorization: <token>`
 * **Body:**
@@ -745,11 +762,28 @@
             "message": "Sent successfully"
         }
 ---
+**Retrieve Service Providers**
+---
+* **URL** `http://localhost:8080/api/representative/service-providers`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
+
+        [
+            {
+                "id": 123
+                "name": "john",
+                "username": "john31",
+                "authorization": true
+            },
+            ...
+        ]
+---
 ## Service Provider APIs
 ---
 **Log In**
 ---
-* **URL** `http://localhost:8080/api/serviceprovider/login`
+* **URL** `http://localhost:8080/api/service-provider/login`
 * **Method:** `PUT`
 * **Headers:** `Content-Type: application/json`
 * **Body:**
@@ -766,7 +800,7 @@
 ---
 **Log Out**
 ---
-* **URL** `http://localhost:8080/api/logout`
+* **URL** `http://localhost:8080/api/service-provider/logout`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
@@ -777,7 +811,7 @@
 ---
 **Send Email**
 ---
-* **URL** `http://localhost:8080/api/serviceprovider/email`
+* **URL** `http://localhost:8080/api/service-provider/email`
 * **Method:** `POST`
 * **Headers:** `Content-Type: application/json, Authorization: <token>`
 * **Response:**
@@ -797,7 +831,7 @@
 ---
 **Retrieve Products by Category**
 ---
-* **URL** `http://localhost:8080/api/product/category/{categoryId}`
+* **URL** `http://localhost:8080/api/public/products/category/{categoryId}`
 * **Method:** `GET`
 * **Response:**
 
@@ -837,7 +871,7 @@
 ---
 **Retrieve Product by Id**
 ---
-* **URL** `http://localhost:8080/api/product/{id}`
+* **URL** `http://localhost:8080/api/public/product/{id}`
 * **Method:** `GET`
 * **Response:**
 
@@ -874,7 +908,7 @@
 ---
 **Search Products**
 ---
-* **URL** `http://localhost:8080/api/product?search=<query>`
+* **URL** `http://localhost:8080/api/public/products?search=<query>`
 * **Method:** `GET`
 * **Response:**
 
@@ -914,7 +948,7 @@
 ---
 **Retrieve 10 Latest Products**
 ---
-* **URL** `http://localhost:8080/api/product/latest`
+* **URL** `http://localhost:8080/api/public/products/latest`
 * **Method:** `GET`
 * **Response:**
 
@@ -954,7 +988,7 @@
 ---
 **Update Manual Views**
 ---
-* **URL** `http://localhost:8080/api/product/manual/view/{manualId}`
+* **URL** `http://localhost:8080/api/public/product/manual/view/{manualId}`
 * **Method:** `GET`
 * **Response:**
 
