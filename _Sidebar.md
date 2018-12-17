@@ -13,6 +13,7 @@
 * [Create a Representative](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-representative)
 * [Retrieve Representatives](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-representatives)
 * [Create a Service Provider](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-service-provider)
+* [Retrieve Service Providers](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-service-providers)
 
 
 ### Consumer's API
@@ -37,6 +38,7 @@
 * [Retrieve Products with Selection](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-products-with-selection)
 * [Update Service Provider Authorization](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#update-service-provider-authorization)
 * [Send Email](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#send-email)
+* [Retrieve Service Providers](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-service-providers-1)
 
 
 ### Service Provider APIs
