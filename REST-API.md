@@ -311,7 +311,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"m
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 2.4,
                     "views": 4
@@ -321,7 +321,8 @@
             "category": {
                 "id": 1,
                 "name": "tv"
-            }
+            },
+            "views": 92
         }
 ---
 **Add/Remove Badge**
@@ -355,7 +356,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"m
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 2.4,
                     "views": 4,
@@ -370,7 +371,8 @@
                 "id": 1,
                 "name": "tv"
             },
-            "hasBadge": true
+            "hasBadge": true,
+            "views": 92
         }
 ---
 **Retrieve Product by Id**
@@ -398,7 +400,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"m
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 2.4,
                     "views": 5,
@@ -413,7 +415,8 @@
                 "id": 1,
                 "name": "tv"
             },
-            "hasBadge": false
+            "hasBadge": false,
+            "views": 92
         }
 ---
 **Rate a Manual**
@@ -447,7 +450,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 5,
                     "views": 5,
@@ -462,7 +465,8 @@
                 "id": 1,
                 "name": "tv"
             },
-            "hasBadge": true
+            "hasBadge": true,
+            "views": 92
         }
 ---
 **Add Note on a Manual**
@@ -496,7 +500,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 5,
                     "views": 5,
@@ -511,7 +515,8 @@
                 "id": 1,
                 "name": "tv"
             },
-            "hasBadge": true
+            "hasBadge": true,
+            "views": 92
         }
 ---
 ## Representative's APIs
@@ -592,7 +597,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"m
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 0,
                     "views": 0
@@ -602,8 +607,9 @@
             "category": {
                 "id": 1,
                 "name": "tv"
-            }
-        }
+            },
+            "views": 0
+       
 ---
 **Delete Products' Image**
 ---
@@ -630,7 +636,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"m
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 2.4,
                     "views": 4,
@@ -640,7 +646,8 @@
             "category": {
                 "id": 1,
                 "name": "tv"
-            }
+            },
+            "views": 92
         }
 ---
 **Delete Product's Manual**
@@ -668,7 +675,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"m
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 2.4,
                     "views": 3,
@@ -678,7 +685,8 @@
             "category": {
                 "id": 1,
                 "name": "tv"
-            }
+            },
+            "views": 92
         }
 ---
 **Retrieve Products with Selection**
@@ -707,7 +715,7 @@
                 "manuals": [
                     {
                         "id": 1,
-                        "description": "manual description"m
+                        "description": "manual description",
                         "url": "some url",
                         "rating": 2.4,
                         "views": 3,
@@ -718,7 +726,8 @@
                     "id": 1,
                     "name": "tv"
                 },
-                "selection": 3
+                "selection": 3,
+                "views": 92
              },
              ...
         ]
@@ -733,7 +742,6 @@
         {
             "serviceProviderId": 2,
             "authorization": true
-
         }
 * **Response:**
 
@@ -854,7 +862,7 @@
                  "manuals": [
                      {
                          "id": 1,
-                         "description": "manual description"m
+                         "description": "manual description",
                          "url": "some url",
                          "rating": 2.4,
                          "views": 2
@@ -864,7 +872,8 @@
                  "category": {
                      "id": 1,
                      "name": "tv"
-                 }
+                 },
+                 "views": 92
              },
              ...
         ]
@@ -893,7 +902,7 @@
             "manuals": [
                 {
                     "id": 1,
-                    "description": "manual description"m
+                    "description": "manual description",
                     "url": "some url",
                     "rating": 2.4,
                     "views": 23
@@ -903,7 +912,8 @@
             "category": {
                 "id": 1,
                 "name": "tv"
-            }
+            },
+            "views": 92
         }
 ---
 **Search Products**
@@ -931,7 +941,7 @@
                 "manuals": [
                     {
                         "id": 1,
-                        "description": "manual description"m
+                        "description": "manual description",
                         "url": "some url",
                         "rating": 2.4,
                         "views": 2
@@ -941,7 +951,8 @@
                 "category": {
                     "id": 1,
                     "name": "tv"
-                }
+                },
+                "views": 92
             },
             ...
         ]
@@ -971,7 +982,7 @@
                 "manuals": [
                     {
                         "id": 1,
-                        "description": "manual description"m
+                        "description": "manual description",
                         "url": "some url",
                         "rating": 2.4,
                         "views": 2
@@ -981,7 +992,8 @@
                 "category": {
                     "id": 1,
                     "name": "tv"
-                }
+                },
+                "views": 92
             },
             ...
         ]
