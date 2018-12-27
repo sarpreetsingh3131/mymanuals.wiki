@@ -5,6 +5,9 @@
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
 * [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-category)
 * [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-categories)
+* [Create an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-an-ad-agent)
+* [Retrieve Ad Agents](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-ad-agents)
+* [Retrieve an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-an-ad-agent)
 
 
 ### Company's APIs
@@ -27,7 +30,7 @@
 * [Retrieve Product by Id](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-product-by-id)
 * [Rate a Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#rate-a-manual)
 * [Add Note on a Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#add-note-on-a-manual)
-
+* [Retrieve Service Providers](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-service-providers-1)
 
 ### Representative's APIs
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-in-2)
@@ -38,13 +41,14 @@
 * [Retrieve Products with Selection](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-products-with-selection)
 * [Update Service Provider Authorization](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#update-service-provider-authorization)
 * [Send Email](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#send-email)
-* [Retrieve Service Providers](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-service-providers-1)
+* [Retrieve Service Providers](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-service-providers-2)
 
 
 ### Service Provider APIs
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-in-3)
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#log-out-3)
 * [Send Email](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#send-email-1)
+* [Update Email and Phone](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#update-email-and-phone)
 
 
 ### Public APIs
