@@ -93,6 +93,62 @@
             ...
         ]
 ---
+**Create an Ad Agent**
+---
+* **URL** `http://localhost:8080/api/system-admin/ad-agent`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json`
+* **Body:**
+
+        {
+            "name": "some name",
+            "username": "some username",
+            "password": "some password",
+            "email": "some email"
+        }
+* **Response:**
+
+        {
+            "id": 1323
+            "name": "some name",
+            "username": "some username",
+            "password": "some password",
+            "email": "some email"
+        }
+---
+**Retrieve Ad Agents**
+---
+* **URL** `http://localhost:8080/api/system-admin/ad-agents`
+* **Method:** `GET`
+* **Response:**
+
+        [
+            {
+                "id": 23842834,
+                "name": "apple",
+                "username": "some username",
+                "password": "some password",
+                "email": "some email"
+            },
+            ...
+        ]
+---
+**Retrieve an Ad Agent**
+---
+* **URL** `http://localhost:8080/api/system-admin/ad-agent/{id}`
+* **Method:** `GET`
+* **Response:**
+
+        {
+            "id": 23842834,
+            "name": "apple",
+            "username": "some username",
+            "password": "some password",
+            "email": "some email"
+        }
+---
+
+
 ## Company's APIs
 ---
 **Log In**
@@ -198,6 +254,8 @@
             ...
         ]
 ---
+
+
 ## Consumer's APIs
 ---
 **Sign Up**
@@ -293,37 +351,40 @@
 * **Headers:** `Authorization: <token>`
 * **Response:**
 
-        {
-            "id": 1,
-            "name": "Samsung 4K Smart TV",
-            "model": "UE55F8000AFXZ",
-            "primaryImage": {
-                "id": 22,
-                "url: "some url"
-            },
-            "secondaryImages": [
-                {
-                    "id": 1,
-                    "url": "some url"
-                },
-                ...
-            ],
-            "manuals": [
-                {
-                    "id": 1,
-                    "description": "manual description",
-                    "url": "some url",
-                    "rating": 2.4,
-                    "views": 4
-                },
-                ...
-            ],
-            "category": {
+        [
+            {
                 "id": 1,
-                "name": "tv"
+                "name": "Samsung 4K Smart TV",
+                "model": "UE55F8000AFXZ",
+                "primaryImage": {
+                    "id": 22,
+                    "url: "some url"
+                },
+                "secondaryImages": [
+                    {
+                        "id": 1,
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "description": "manual description",
+                        "url": "some url",
+                        "rating": 2.4,
+                        "views": 4
+                    },
+                    ...
+                ],
+                "category": {
+                    "id": 1,
+                    "name": "tv"
+                },
+                "views": 92
             },
-            "views": 92
-        }
+            ...
+        ]
 ---
 **Add/Remove Badge**
 ---
@@ -519,6 +580,25 @@
             "views": 92
         }
 ---
+**Retrieve Service Providers**
+---
+* **URL** `http://localhost:8080/api/consumer/service-providers`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
+
+        [
+            {
+                "name": "some name",
+                "email": "some email",
+                "phone": 13242434,
+                "company": "some company name"
+            },
+            ...
+        ]
+---
+
+
 ## Representative's APIs
 ---
 **Log In**
@@ -609,7 +689,7 @@
                 "name": "tv"
             },
             "views": 0
-       
+
 ---
 **Delete Products' Image**
 ---
@@ -787,6 +867,8 @@
             ...
         ]
 ---
+
+
 ## Service Provider APIs
 ---
 **Log In**
@@ -835,6 +917,31 @@
             "message": "Sent successfully"
         }
 ---
+**Update Email and Phone**
+---
+* **URL** `http://localhost:8080/api/service-provider`
+* **Method:** `PUT`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Response:**
+* **Body:**
+
+        {
+            "email": "some email",
+            "phone": 122434233
+        }
+* **Response:**
+
+        {
+            "id": "some id",
+            "name": "some name",
+            "username": "some username",
+            "authorization": true,
+            "email": "some email",
+            "phone": 122434233
+        }
+---
+
+
 ## Public APIs
 ---
 **Retrieve Products by Category**
