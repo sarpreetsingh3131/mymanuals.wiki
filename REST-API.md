@@ -253,7 +253,9 @@
                 "id": 123
                 "name": "john",
                 "username": "john31",
-                "authorization": true
+                "authorization": true,
+                "email": "some email",
+                "phone": 939272873  
             },
             ...
         ]
