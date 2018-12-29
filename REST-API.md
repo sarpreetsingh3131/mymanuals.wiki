@@ -226,7 +226,9 @@
             "name": "john",
             "username": "john31",
             "password": "mypassoword",
-            "authorization": true
+            "authorization": true,
+            "email": "some email",
+            "phone": 939272873  
         }
 * **Response:**
 
@@ -234,7 +236,9 @@
             "id": 23842834,
             "name": "john",
             "username": "john31",
-            "authorization": true
+            "authorization": true,
+            "email": "some email",
+            "phone": 939272873  
         }
 ---
 **Retrieve Service Providers**
