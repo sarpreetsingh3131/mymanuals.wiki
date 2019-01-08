@@ -27,3 +27,17 @@
         {
             "message": "Logged out successfully"
         }
+---
+**Create Advertisement**
+---
+* **URL** `http://localhost:8080/api/ad-agent/advertisement`
+* **Method:** `POST`
+* **Headers:** `Authorization: <token>`
+* **Body:**
+        {
+            "data": "urltoimg",
+            "advertisementText": "text of advertisement"
+        }
+* **Response:**
+        {
+        }
