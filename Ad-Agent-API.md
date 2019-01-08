@@ -43,3 +43,14 @@
 
         {
         }
+---
+**Get All Advertisements of specific AdAgent
+---
+* **URL** `http://localhost:8080/api/ad-agent/advertisement`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Responce:**
+
+        {
+           
+        }
