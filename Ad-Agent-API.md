@@ -35,7 +35,7 @@
 * **Headers:** `Authorization: <token>`
 * **Body:**
         {
-            "data": "urltoimg",
+            "data": "image data",
             "advertisementText": "text of advertisement"
         }
 * **Response:**
