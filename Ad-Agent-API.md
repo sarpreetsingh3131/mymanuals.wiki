@@ -34,10 +34,12 @@
 * **Method:** `POST`
 * **Headers:** `Authorization: <token>`
 * **Body:**
+
         {
             "data": "image data",
             "advertisementText": "text of advertisement"
         }
 * **Response:**
+
         {
         }
