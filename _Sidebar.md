@@ -50,6 +50,9 @@
 * [Send Email](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#send-email-1)
 * [Update Email and Phone](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#update-email-and-phone)
 
+### Ad Agent APIs
+* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#log-in)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#log-out)
 
 ### Public APIs
 * [Retrieve Products by Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-products-by-category)
