@@ -1,13 +1,13 @@
 ### System Admin's APIs
-* [Create a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-company)
-* [Retrieve a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-company)
-* [Retrieve Companies](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-companies)
-* [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-a-category)
-* [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-a-category)
-* [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-categories)
-* [Create an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#create-an-ad-agent)
-* [Retrieve Ad Agents](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-ad-agents)
-* [Retrieve an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/REST-API#retrieve-an-ad-agent)
+* [Create a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#create-a-company)
+* [Retrieve a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-a-company)
+* [Retrieve Companies](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-companies)
+* [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#create-a-category)
+* [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-a-category)
+* [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-categories)
+* [Create an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#create-an-ad-agent)
+* [Retrieve Ad Agents](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-ad-agents)
+* [Retrieve an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-an-ad-agent)
 
 
 ### Company's APIs
