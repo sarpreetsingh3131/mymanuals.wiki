@@ -1,13 +1,13 @@
 ### System Admin's APIs
-* [Create a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#create-a-company)
-* [Retrieve a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-a-company)
-* [Retrieve Companies](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-companies)
-* [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#create-a-category)
-* [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-a-category)
-* [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-categories)
-* [Create an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#create-an-ad-agent)
-* [Retrieve Ad Agents](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-ad-agents)
-* [Retrieve an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API#retrieve-an-ad-agent)
+* [Create a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-a-company)
+* [Retrieve a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-a-company)
+* [Retrieve Companies](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-companies)
+* [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-a-category)
+* [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-a-category)
+* [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-categories)
+* [Create an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-an-ad-agent)
+* [Retrieve Ad Agents](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-ad-agents)
+* [Retrieve an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-an-ad-agent)
 
 
 ### Company's APIs
@@ -19,7 +19,7 @@
 * [Retrieve Service Providers](https://github.com/sarpreetsingh3131/mymanuals/wiki/Company's-APIs#retrieve-service-providers)
 
 
-### Consumer's API
+### Consumer's APIs
 * [Sign Up](https://github.com/sarpreetsingh3131/mymanuals/wiki/Consumer's-APIs#sign-up)
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Consumer's-APIs#log-in)
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Consumer's-APIs#log-out)
@@ -44,17 +44,17 @@
 * [Retrieve Service Providers](https://github.com/sarpreetsingh3131/mymanuals/wiki/Representative's-APIs#retrieve-service-providers)
 
 
-### Service Provider APIs
-* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#log-in)
-* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#log-out)
-* [Send Email](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#send-email)
-* [Update Email and Phone](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#update-email-and-phone)
-* [Retrieve Profile](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#retrieve-profile)
+### Service Provider's APIs
+* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider's-APIs#log-in)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider's-APIs#log-out)
+* [Send Email](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider's-APIs#send-email)
+* [Update Email and Phone](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider's-APIs#update-email-and-phone)
+* [Retrieve Profile](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider's-APIs#retrieve-profile)
 
-### Ad Agent APIs
-* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#log-in)
-* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#log-out)
-* [Retrieve Advertisements](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#retrieve-advertisements)
+### Ad Agent's APIs
+* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent's-APIs#log-in)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent's-APIs#log-out)
+* [Retrieve Advertisements](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent's-APIs#retrieve-advertisements)
 
 ### Public APIs
 * [Retrieve Products by Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-products-by-category)
