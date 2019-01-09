@@ -62,4 +62,5 @@
 * [Search Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#search-products)
 * [Retrieve 10 Latest Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-10-latest-products)
 * [Update Manual Views](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#update-manual-views)
+* [Retrieve Random Advertisement](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-random-advertisement)
 
