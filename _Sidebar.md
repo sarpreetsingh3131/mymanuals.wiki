@@ -49,6 +49,7 @@
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#log-out-3)
 * [Send Email](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#send-email-1)
 * [Update Email and Phone](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#update-email-and-phone)
+* [Retrieve Profile](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs#retrieve-profile-1)
 
 ### Ad Agent APIs
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#log-in)
