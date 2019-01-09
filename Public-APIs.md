@@ -169,9 +169,22 @@
 
         {
             "id": 1,
-            "description": "manual description"m
+            "description": "manual description",
             "url": "some url",
             "rating": 2.4,
+            "views": 2
+        }
+---
+**Retrieve Random Advertisement**
+---
+* **URL** `http://localhost:8080/api/public/advertisement`
+* **Method:** `GET`
+* **Response:**
+
+        {
+            "id": 122324,
+            "imageUrl": "some imageUrl",
+            "title": "some title",
             "views": 2
         }
 ---
