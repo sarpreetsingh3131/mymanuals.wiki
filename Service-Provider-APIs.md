@@ -69,3 +69,20 @@
             "phone": 122434233
         }
 ---
+**Retrieve Profile**
+---
+* **URL** `http://localhost:8080/api/service-provider/profile`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
+* **Response:**
+
+        {
+            "id": "some id",
+            "name": "some name",
+            "username": "some username",
+            "authorization": true,
+            "email": "some email",
+            "phone": 122434233
+        }
+---
