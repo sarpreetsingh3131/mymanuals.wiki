@@ -53,6 +53,7 @@
 ### Ad Agent APIs
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#log-in)
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#log-out)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent-API#retrieve-advertisements)
 
 ### Public APIs
 * [Retrieve Products by Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-products-by-category)
