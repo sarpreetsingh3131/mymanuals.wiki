@@ -52,7 +52,7 @@
 ---
 **Retrieve Advertisements**
 ---
-* **URL** `http://localhost:8080/api/ad-agent/advertisement`
+* **URL** `http://localhost:8080/api/ad-agent/advertisements`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
