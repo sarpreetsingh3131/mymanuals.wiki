@@ -1,6 +1,0 @@
-* [System Admin's API](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-API)
-* [Company's APIs](https://github.com/sarpreetsingh3131/mymanuals/wiki/Company's-APIs)
-* [Consumer's APIs](https://github.com/sarpreetsingh3131/mymanuals/wiki/Consumer's-APIs)
-* [Representative's APIs](https://github.com/sarpreetsingh3131/mymanuals/wiki/Representative's-APIs)
-* [Service Provider APIs](https://github.com/sarpreetsingh3131/mymanuals/wiki/Service-Provider-APIs)
-* [Public APIs](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs)
