@@ -28,7 +28,7 @@
             "message": "Logged out successfully"
         }
 ---
-**Create Advertisement**
+**Create an Advertisement**
 ---
 * **URL** `http://localhost:8080/api/ad-agent/advertisement`
 * **Method:** `POST`
@@ -36,21 +36,34 @@
 * **Body:**
 
         {
-            "data": "image data",
-            "advertisementText": "text of advertisement"
+            "image": {
+                "data": "base 64 data"
+            },
+            "title": "some title"
         }
 * **Response:**
 
         {
+            "id": 122424,
+            "imageUrl": "some url",
+            "title": "some title",
+            "views": 0
         }
 ---
-**Get All Advertisements of specific AdAgent
+**Retrieve Advertisements**
 ---
 * **URL** `http://localhost:8080/api/ad-agent/advertisement`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
-* **Responce:**
+* **Response:**
 
-        {
-           
-        }
+        [
+            {
+                "id": 122424,
+                "imageUrl": "some url",
+                "title": "some title",
+                "views": 0
+            },
+            ...
+        ]
+        
