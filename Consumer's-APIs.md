@@ -324,13 +324,14 @@
 ---
 **Retrieve Service Providers**
 ---
-* **URL** `http://localhost:8080/api/consumer/service-providers`
+* **URL** `http://localhost:8080/api/consumer/product/{id}/service-providers`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
 
         [
             {
+                "id": 121323,
                 "name": "some name",
                 "email": "some email",
                 "phone": 13242434,
