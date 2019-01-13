@@ -175,7 +175,15 @@
                 "name": "tv"
             },
             "hasBadge": true,
-            "views": 92
+            "views": 92,
+            "comments": [
+                {
+                    "id": 1313,
+                    "text": "some text",
+                    "consumerName": "some name"
+                 },
+                 ...
+            ]
         }
 ---
 **Retrieve Product by Id**
@@ -219,7 +227,15 @@
                 "name": "tv"
             },
             "hasBadge": false,
-            "views": 92
+            "views": 92,
+            "comments": [
+                {
+                    "id": 1313,
+                    "text": "some text",
+                    "consumerName": "some name"
+                 },
+                 ...
+            ]
         }
 ---
 **Rate a Manual**
@@ -269,7 +285,15 @@
                 "name": "tv"
             },
             "hasBadge": true,
-            "views": 92
+            "views": 92,
+            "comments": [
+                {
+                    "id": 1313,
+                    "text": "some text",
+                    "consumerName": "some name"
+                 },
+                 ...
+            ]
         }
 ---
 **Add Note on a Manual**
@@ -319,7 +343,15 @@
                 "name": "tv"
             },
             "hasBadge": true,
-            "views": 92
+            "views": 92,
+            "comments": [
+                {
+                    "id": 1313,
+                    "text": "some text",
+                    "consumerName": "some name"
+                 },
+                 ...
+            ]
         }
 ---
 **Retrieve Service Providers**
@@ -339,4 +371,62 @@
             },
             ...
         ]
+---
+**Create a Comment**
+---
+* **URL** `http://localhost:8080/api/consumer/product/comment`
+* **Method:** `POST`
+* **Headers:** `Content-Type: application/json, Authorization: <token>`
+* **Body:**
+
+        {
+            "text": "comment text",
+            "productId: 1241
+        }
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description",
+                    "url": "some url",
+                    "rating": 2.4,
+                    "views": 4,
+                     "notes": [
+                         "id": 1,
+                         "note": "some note"
+                     ],
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "hasBadge": true,
+            "views": 92,
+            "comments": [
+                {
+                    "id": 1313,
+                    "text": "some text",
+                    "consumerName": "some name"
+                 },
+                 ...
+            ]
+        }
 ---
