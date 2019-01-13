@@ -36,6 +36,8 @@
 * [Rate a Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/Consumer's-APIs#rate-a-manual)
 * [Add Note on a Manual](https://github.com/sarpreetsingh3131/mymanuals/wiki/Consumer's-APIs#add-note-on-a-manual)
 * [Retrieve Service Providers](https://github.com/sarpreetsingh3131/mymanuals/wiki/Consumer's-APIs#retrieve-service-providers)
+* [Create a Comment](https://github.com/sarpreetsingh3131/mymanuals/wiki/Consumer's-APIs#create-a-comment)
+
 
 ### Representative's APIs
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Representative's-APIs#log-in)
@@ -60,6 +62,7 @@
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent's-APIs#log-in)
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent's-APIs#log-out)
 * [Retrieve Advertisements](https://github.com/sarpreetsingh3131/mymanuals/wiki/Ad-Agent's-APIs#retrieve-advertisements)
+
 
 ### Public APIs
 * [Retrieve Products by Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-products-by-category)
