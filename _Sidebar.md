@@ -6,8 +6,13 @@
 * [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-a-category)
 * [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-categories)
 * [Create an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-an-ad-agent)
-* [Retrieve Ad Agents](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-ad-agents)
 * [Retrieve an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-an-ad-agent)
+* [Retrieve Ad Agents](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-ad-agents)
+* [Create a System Admin](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-a-system-admin)
+* [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#log-in)
+* [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#log-out)
+* [Retrieve All Companies And Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-all-companies-and-products)
+* [Retrieve All Advertisements](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-all-advertisements)
 
 
 ### Company's APIs
