@@ -13,6 +13,7 @@
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#log-out)
 * [Retrieve All Companies And Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-all-companies-and-products)
 * [Retrieve All Advertisements](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-all-advertisements)
+* [Set Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#set-featured-product)
 
 
 ### Company's APIs
