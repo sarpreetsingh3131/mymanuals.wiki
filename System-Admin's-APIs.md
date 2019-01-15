@@ -274,4 +274,18 @@
             ...
         ]
 ----
+**Set Featured Product**
+---
+* **URL** `http://localhost:8080/api/system-admin/featured-product`
+* **Method:** `PUT`
+* **Headers:** `Authorization: <token>`
+* **Body:**
 
+        [
+            "id":123
+        ]
+* **Response:**
+
+        [
+            "id":123
+        ]
