@@ -281,11 +281,11 @@
 * **Headers:** `Authorization: <token>`
 * **Body:**
 
-        [
+        {
             "id":123
-        ]
+        }
 * **Response:**
 
-        [
+        {
             "id":123
-        ]
+        }
