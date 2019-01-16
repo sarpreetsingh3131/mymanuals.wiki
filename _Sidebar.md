@@ -3,8 +3,6 @@
 * [Retrieve a Company](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-a-company)
 * [Retrieve Companies](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-companies)
 * [Create a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-a-category)
-* [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-a-category)
-* [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-categories)
 * [Create an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-an-ad-agent)
 * [Retrieve an Ad Agent](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-an-ad-agent)
 * [Retrieve Ad Agents](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-ad-agents)
@@ -73,4 +71,6 @@
 * [Retrieve 10 Latest Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-10-latest-products)
 * [Update Manual Views](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#update-manual-views)
 * [Retrieve Random Advertisement](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-random-advertisement)
+* [Retrieve a Category](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-a-category)
+* [Retrieve Categories](https://github.com/sarpreetsingh3131/mymanuals/wiki/Public-APIs#retrieve-categories)
 
