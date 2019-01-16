@@ -9,7 +9,7 @@
 * [Create a System Admin](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-a-system-admin)
 * [Log In](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#log-in)
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#log-out)
-* [Count Companies And Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#count-companies-and-products)
+* [Count Companies and Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#count-companies-and-products)
 * [Retrieve All Advertisements](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-all-advertisements)
 * [Set Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#set-featured-product)
 * [Get Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#get-featured-product)
