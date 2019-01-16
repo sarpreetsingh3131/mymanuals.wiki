@@ -70,33 +70,6 @@
             "name": "phones"
         }
 ---
-**Retrieve a Category**
----
-* **URL** `http://localhost:8080/api/system-admin/category/{categoryId}`
-* **Method:** `GET`
-* **Headers:** `Authorization: <token>`
-* **Response:**
-
-        {
-            "id": 1,
-            "name": "phones"
-        }
----
-**Retrieve Categories**
----
-* **URL** `http://localhost:8080/api/system-admin/categories`
-* **Method:** `GET`
-* **Headers:** `Authorization: <token>`
-* **Response:**
-
-        [
-            {
-                "id": 1,
-                "name": "phones"
-            },
-            ...
-        ]
----
 **Create an Ad Agent**
 ---
 * **URL** `http://localhost:8080/api/system-admin/ad-agent`
@@ -176,7 +149,6 @@
             "email": "some email"
         }
 ---
----
 **Log In**
 ---
 * **URL** `http://localhost:8080/api/system-admin/login`
@@ -205,56 +177,16 @@
             "message": "Logged out successfully"
         }
 ---
-**Retrieve All Companies and Products**
+**Count Companies and Products**
 ---
-* **URL** `http://localhost:8080/api/system-admin/companies-products`
+* **URL** `http://localhost:8080/api/system-admin/count/companies-products`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
 * **Response:**
 
         {
-            "companies: [
-                 {
-                    "id": 23842834,
-                     "name": "apple",
-                      "description": "electronic devices company",
-                      "username": "apple123"
-                 },
-                 ...
-            ],
-            "products": [
-                {
-                    "id": 1,
-                    "name": "Samsung 4K Smart TV",
-                    "model": "UE55F8000AFXZ",
-                    "primaryImage": {
-                        "id": 22,
-                        "url: "some url"
-                    },
-                    "secondaryImages": [
-                        {
-                            "id": 1,
-                            "url": "some url"
-                        },
-                        ...
-                    ],
-                    "manuals": [
-                        {
-                            "id": 1,
-                            "description": "manual description",
-                            "url": "some url",
-                            "rating": 2.4,
-                            "views": 2
-                        },
-                        ...
-                    ],
-                    "category": {
-                        "id": 1,
-                        "name": "tv"
-                    },
-                    "views": 92
-                },
-            ]
+            "companies": 12
+            "products": 200
         }
 ---
 **Retrieve All Advertisements**
