@@ -11,8 +11,8 @@
 * [Log Out](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#log-out)
 * [Count Companies and Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#count-companies-and-products)
 * [Retrieve All Advertisements](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-all-advertisements)
-* [Set Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#set-featured-product)
-* [Get Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#get-featured-product)
+* [Create Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-featured-product)
+* [Retrieve Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-featured-product)
 
 
 ### Company's APIs
