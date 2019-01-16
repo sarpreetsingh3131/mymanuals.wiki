@@ -208,18 +208,41 @@
 ----
 **Set Featured Product**
 ---
-* **URL** `http://localhost:8080/api/system-admin/featured-product`
+* **URL** `http://localhost:8080/api/system-admin/featured-product/{id}`
 * **Method:** `PUT`
 * **Headers:** `Authorization: <token>`
-* **Body:**
-
-        {
-            "productId":123
-        }
 * **Response:**
 
         {
-            "productId":123
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description",
+                    "url": "some url",
+                    "rating": 2.4,
+                    "views": 2
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "views": 92
         }
 ----
 **Get Featured Product**
@@ -227,9 +250,36 @@
 * **URL** `http://localhost:8080/api/system-admin/featured-product`
 * **Method:** `GET`
 * **Headers:** `Authorization: <token>`
-
 * **Response:**
 
         {
-            "productId":123
+            "id": 1,
+            "name": "Samsung 4K Smart TV",
+            "model": "UE55F8000AFXZ",
+            "primaryImage": {
+                "id": 22,
+                "url: "some url"
+            },
+            "secondaryImages": [
+                {
+                    "id": 1,
+                    "url": "some url"
+                },
+                ...
+            ],
+            "manuals": [
+                {
+                    "id": 1,
+                    "description": "manual description",
+                    "url": "some url",
+                    "rating": 2.4,
+                    "views": 2
+                },
+                ...
+            ],
+            "category": {
+                "id": 1,
+                "name": "tv"
+            },
+            "views": 92
         }
