@@ -282,12 +282,12 @@
 * **Body:**
 
         {
-            "id":123
+            "productId":123
         }
 * **Response:**
 
         {
-            "id":123
+            "productId":123
         }
 ----
 **Get Featured Product**
@@ -299,5 +299,5 @@
 * **Response:**
 
         {
-            "id":123
+            "productId":123
         }
