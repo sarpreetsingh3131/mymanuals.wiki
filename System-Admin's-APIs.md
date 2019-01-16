@@ -206,7 +206,7 @@
             ...
         ]
 ----
-**Create a Featured Product**
+**Create Featured Product**
 ---
 * **URL** `http://localhost:8080/api/system-admin/featured-product/{id}`
 * **Method:** `POST`
