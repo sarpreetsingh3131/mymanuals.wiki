@@ -188,3 +188,29 @@
             "views": 2
         }
 ---
+---
+**Retrieve a Category**
+---
+* **URL** `http://localhost:8080/api/public/category/{categoryId}`
+* **Method:** `GET`
+* **Response:**
+
+        {
+            "id": 1,
+            "name": "phones"
+        }
+---
+**Retrieve Categories**
+---
+* **URL** `http://localhost:8080/api/public/categories`
+* **Method:** `GET`
+* **Response:**
+
+        [
+            {
+                "id": 1,
+                "name": "phones"
+            },
+            ...
+        ]
+---
