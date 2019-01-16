@@ -289,3 +289,15 @@
         {
             "id":123
         }
+----
+**Get Featured Product**
+---
+* **URL** `http://localhost:8080/api/system-admin/featured-product`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+
+* **Response:**
+
+        {
+            "id":123
+        }
