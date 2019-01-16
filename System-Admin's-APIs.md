@@ -206,10 +206,10 @@
             ...
         ]
 ----
-**Set Featured Product**
+**Create a Featured Product**
 ---
 * **URL** `http://localhost:8080/api/system-admin/featured-product/{id}`
-* **Method:** `PUT`
+* **Method:** `POST`
 * **Headers:** `Authorization: <token>`
 * **Response:**
 
@@ -245,7 +245,7 @@
             "views": 92
         }
 ----
-**Get Featured Product**
+**Retrieve Featured Product**
 ---
 * **URL** `http://localhost:8080/api/system-admin/featured-product`
 * **Method:** `GET`
