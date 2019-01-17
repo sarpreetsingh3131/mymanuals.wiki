@@ -13,6 +13,7 @@
 * [Retrieve All Advertisements](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-all-advertisements)
 * [Create Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#create-featured-product)
 * [Retrieve Featured Product](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-featured-product)
+* [Retrieve All Products](https://github.com/sarpreetsingh3131/mymanuals/wiki/System-Admin's-APIs#retrieve-all-products)
 
 
 ### Company's APIs
