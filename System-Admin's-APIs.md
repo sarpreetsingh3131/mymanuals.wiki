@@ -283,3 +283,46 @@
             },
             "views": 92
         }
+----
+**Retrieve All Products**
+---
+* **URL** `http://localhost:8080/api/system-admin/products`
+* **Method:** `GET`
+* **Headers:** `Authorization: <token>`
+* **Response:**
+
+        [
+            {
+                "id": 1,
+                "name": "Samsung 4K Smart TV",
+                "model": "UE55F8000AFXZ",
+                "primaryImage": {
+                    "id": 22,
+                    "url: "some url"
+                },
+                "secondaryImages": [
+                    {
+                        "id": 1,
+                        "url": "some url"
+                    },
+                    ...
+                ],
+                "manuals": [
+                    {
+                        "id": 1,
+                        "description": "manual description",
+                        "url": "some url",
+                        "rating": 2.4,
+                        "views": 2
+                    },
+                    ...
+                ],
+                "category": {
+                    "id": 1,
+                    "name": "tv"
+                },
+                "views": 92
+            },
+            ...
+        ]
+---
