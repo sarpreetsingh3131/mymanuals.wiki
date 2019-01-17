@@ -126,8 +126,8 @@
 * **Method:** `GET`
 * **Response:**
 
-        [
-            {
+        {
+            "featuredProduct":  {
                 "id": 1,
                 "name": "Samsung 4K Smart TV",
                 "model": "UE55F8000AFXZ",
@@ -158,8 +158,41 @@
                 },
                 "views": 92
             },
-            ...
-        ]
+            "products": [
+                {
+                    "id": 1,
+                    "name": "Samsung 4K Smart TV",
+                    "model": "UE55F8000AFXZ",
+                    "primaryImage": {
+                        "id": 22,
+                        "url: "some url"
+                    },
+                    "secondaryImages": [
+                        {
+                            "id": 1,
+                            "url": "some url"
+                        },
+                        ...
+                    ],
+                    "manuals": [
+                        {
+                            "id": 1,
+                            "description": "manual description",
+                            "url": "some url",
+                            "rating": 2.4,
+                            "views": 2
+                        },
+                        ...
+                    ],
+                    "category": {
+                        "id": 1,
+                        "name": "tv"
+                    },
+                    "views": 92
+                },
+                ...        
+            ]
+       }
 ---
 **Update Manual Views**
 ---
